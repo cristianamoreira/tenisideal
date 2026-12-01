@@ -17,6 +17,7 @@ from PIL import Image
 
 import gerar_video_tiktok as vid  # carregar_catalogo, baixar, recortar, amazon, eh_trilha, distintas, sel_*, fmt, preco
 import revisor_copy
+import saida_dia
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 RENDER_JS = os.path.join(RAIZ, "carrossel_estilos", "render.js")
@@ -277,6 +278,7 @@ def main():
     copiados = copiar_para_raiz(pngs)
     print(f"📦 Backup: {len(copiados)} slides copiados para a raiz (carrossel_NN.png)")
     enviar(pngs, legenda, assunto)
+    saida_dia.escrever_saida("carrossel", copiados, legenda, assunto)
 
 
 if __name__ == "__main__":

@@ -21,6 +21,7 @@ import datetime
 import subprocess
 import urllib.request
 import revisor_copy
+import saida_dia
 
 VERDE = "#84CC16"     # verde-lima da marca
 LARANJA = "#ff5a1f"   # realce
@@ -263,6 +264,7 @@ def main():
     legenda = revisor_copy.revisar(cfg["legenda"], contexto=f"legenda do carrossel '{cfg['assunto']}'",
                                    campo="legenda")
     enviar_email(pngs, legenda, cfg["assunto"])
+    saida_dia.escrever_saida("carrossel", pngs, legenda, cfg["assunto"])
 
 
 if __name__ == "__main__":

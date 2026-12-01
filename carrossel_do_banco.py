@@ -90,6 +90,10 @@ def consumir(banco_dir=bp.BANCO_DIR, fila_path=bp.FILA_PADRAO, hoje=None):
         bp.marcar_publicado(fila, item["id"], hoje)
         bp.salvar_fila(fila, fila_path)
         print(f"📦 Fila atualizada: {item['id']} -> publicado em {hoje}")
+        import saida_dia
+        rel = [os.path.relpath(s, os.path.dirname(os.path.abspath(__file__)))
+               for s in slides]
+        saida_dia.escrever_saida("carrossel_banco", rel, legenda, assunto)
     return 0
 
 

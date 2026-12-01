@@ -14,6 +14,7 @@ import urllib.request
 from PIL import Image, ImageDraw, ImageFilter
 import imageio_ffmpeg
 import revisor_copy
+import saida_dia
 
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/120 Safari/537.36"}
@@ -362,6 +363,7 @@ def main():
                                    campo="legenda")
     print(f"🎬 Vídeo gerado — tema: {tema['label']} ({mp4})")
     enviar_email(mp4, legenda, tema["label"])
+    saida_dia.escrever_saida("video", [mp4], legenda, tema["label"])
 
 
 if __name__ == "__main__":

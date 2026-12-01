@@ -24,6 +24,7 @@ import subprocess
 import datetime
 import urllib.request
 import revisor_copy
+import saida_dia
 
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/120 Safari/537.36"}
@@ -606,6 +607,7 @@ def main():
                                    campo="legenda")
     print(f"🎨 Formato do dia: {formato} → {assunto} ({png})")
     enviar_email(png, legenda, assunto)
+    saida_dia.escrever_saida("arte", [png], legenda, assunto)
 
 
 if __name__ == "__main__":
