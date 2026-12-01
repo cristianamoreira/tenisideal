@@ -26,6 +26,7 @@ def banco(tmp_path):
 
 
 def test_consumir_pega_o_primeiro_aprovado_e_marca(banco, monkeypatch):
+    monkeypatch.chdir(banco)
     enviados = []
     monkeypatch.setattr(cdb, "enviar_brevo", lambda body: enviados.append(body) or True)
     rc = cdb.consumir(banco_dir=str(banco), fila_path=str(banco / "fila.json"), hoje="2026-11-10")
@@ -35,6 +36,9 @@ def test_consumir_pega_o_primeiro_aprovado_e_marca(banco, monkeypatch):
     assert fila["fila"][1]["status"] == "publicado"
     assert fila["fila"][1]["publicado_em"] == "2026-11-10"
     assert fila["fila"][2]["status"] == "aprovado"  # só consumiu um
+    import saida_dia
+    s = saida_dia.ler_saida(str(banco / "saida_do_dia.json"))
+    assert s is not None and s["tipo"] == "carrossel_banco"
 
 
 def test_consumir_banco_vazio_retorna_3(tmp_path):

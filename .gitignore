@@ -22,3 +22,6 @@ _material-externo/
 
 # engine de carrosséis (Playwright instalado no workflow)
 carrossel_estilos/node_modules/
+
+# Saída do dia (artefato de execução do publicador)
+saida_do_dia.json
