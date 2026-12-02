@@ -1,11 +1,14 @@
 name: Atualizar preços das lojas na planilha (diário)
 
-# NOTA (01/12/2026): as lojas bloqueiam requisições vindas de datacenter — do GitHub
-# Actions este script lê 0 preço (igual ao verificar_precos.py, que lê 0/194 há tempos).
-# A execução diária de verdade roda NO MAC da Cristiana via launchd
-# (~/Library/LaunchAgents/com.tenisideal.atualizar-precos.plist, 07:15 BRT, USAR_NAVEGADOR=1).
-# Aqui fica só o botão manual, para testes.
+# Divisão de trabalho dos robôs de preço (01/12/2026):
+# - AQUI (diário 10:30 UTC): atualizar_precos_awin.py — feed OFICIAL da Awin para Nike e
+#   Adidas (lojas que bloqueiam navegador). API funciona de datacenter.
+# - NO MAC da Cristiana (launchd 07:15 BRT): atualizar_precos.py com USAR_NAVEGADOR=1 —
+#   lê o site ao vivo de Mizuno/Olympikus (promoções que o feed demora a refletir).
+#   De datacenter o scraping lê 0 preço (igual ao verificar_precos.py, 0/194 há tempos).
 on:
+  schedule:
+    - cron: '30 10 * * *'   # 07:30 BRT, meia hora antes da sincronização que publica o site
   workflow_dispatch:         # botão para rodar na hora
     inputs:
       dry_run:
@@ -34,10 +37,11 @@ jobs:
           GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
         run: echo "$GOOGLE_CREDENTIALS" > credenciais.json
 
-      - name: Ler preços ao vivo nas lojas e corrigir a planilha
+      - name: Atualizar preços de Nike/Adidas pelo feed da Awin
         env:
+          AWIN_FEED_API_KEY: ${{ secrets.AWIN_FEED_API_KEY }}
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           EMAIL_CUPONS: ${{ secrets.EMAIL_CUPONS }}
           EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
-        run: python3 atualizar_precos.py
+        run: python3 atualizar_precos_awin.py
