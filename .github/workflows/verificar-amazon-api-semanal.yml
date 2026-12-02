@@ -1,0 +1,30 @@
+name: Verificar acesso à PA API da Amazon (semanal)
+
+# Testa 1x por semana se a conta atingiu a elegibilidade da Creators API
+# (10 vendas qualificadas nos últimos 30 dias). Quando liberar, avisa por e-mail.
+on:
+  schedule:
+    - cron: '0 12 * * 1'   # toda segunda, 09:00 BRT
+  workflow_dispatch:        # botão para testar na hora
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Testar acesso à Creators API
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_CUPONS: ${{ secrets.EMAIL_CUPONS }}
+          EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+        run: python3 verificar_amazon_api.py
