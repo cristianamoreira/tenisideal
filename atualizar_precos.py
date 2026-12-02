@@ -102,6 +102,54 @@ def preco_ao_vivo(url):
         return None
 
 
+# ---------- Modo navegador (USAR_NAVEGADOR=1): roda no Mac com Chrome real ----------
+# As lojas bloqueiam requisições de servidor (GitHub Actions lê 0 preço desde sempre).
+# Com o Chrome do próprio computador a Amazon e parte das oficiais renderizam normalmente.
+
+# Lojas que não adianta visitar nem com navegador (medido em 01/12/2026):
+# - netshoes/nike: bloqueiam headless (página vazia/403)
+# - amazon: página carrega mas o preço só existe após escolher tamanho (usar PA-API no futuro)
+# - adidas: bloqueia headless após o redirect do tidd.ly
+LOJAS_PULADAS_NAVEGADOR = ("netshoes",)
+DOMINIOS_BLOQUEADOS = ("amazon.", "amzn.to", "nike.com", "adidas.com")
+
+
+def precos_via_navegador(tarefas):
+    """Busca os preços com Playwright + Chrome real. Retorna [(tarefa, preco|None)]."""
+    from playwright.sync_api import sync_playwright
+    resultados = []
+    uteis = []
+    for t in tarefas:
+        if t[2] in LOJAS_PULADAS_NAVEGADOR or any(d in t[4] for d in DOMINIOS_BLOQUEADOS):
+            resultados.append((t, None))
+        else:
+            uteis.append(t)
+    print(f"  [navegador] visitando {len(uteis)} links (pulando {len(tarefas)-len(uteis)} de lojas bloqueadas)")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(channel="chrome", headless=True)
+        pg = browser.new_page(locale="pt-BR")
+        for t in uteis:
+            url, preco = t[4], None
+            try:
+                pg.goto(url, wait_until="domcontentloaded", timeout=30000)
+                # tidd.ly (Awin) redireciona via JS até a loja final — espera sair do wrapper
+                if "tidd.ly" in url or "awin" in url:
+                    try:
+                        pg.wait_for_url(lambda u: "tidd.ly" not in u and "awin" not in u, timeout=15000)
+                    except Exception:
+                        pass
+                pg.wait_for_timeout(2500)
+                preco = preco_da_pagina(pg.content())
+            except Exception as e:
+                if os.environ.get("VERBOSO"):
+                    print(f"  [navegador] ERRO {t[1]} ({t[2]}): {type(e).__name__} {str(e)[:90]}")
+            if os.environ.get("VERBOSO"):
+                print(f"  [navegador] {t[1]} ({t[2]}): {preco if preco else 'sem preço'}")
+            resultados.append((t, preco))
+        browser.close()
+    return resultados
+
+
 def fmt_preco(f):
     """1313.78 -> 'R$ 1313,78' (formato que o parse_price do sync entende)."""
     return ("R$ %.2f" % f).replace(".", ",")
@@ -172,12 +220,18 @@ def main():
             if url and url != "-":
                 tarefas.append((i, nome, loja, c_preco, url, _num(cel(c_preco))))
 
+    limite = os.environ.get("LIMITE", "")
+    if limite.isdigit():
+        tarefas = tarefas[:int(limite)]
     print(f"🔎 Consultando {len(tarefas)} links de produto...")
-    resultados = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        futs = {ex.submit(preco_ao_vivo, t[4]): t for t in tarefas}
-        for fut in concurrent.futures.as_completed(futs):
-            resultados.append((futs[fut], fut.result()))
+    if os.environ.get("USAR_NAVEGADOR", "") == "1":
+        resultados = precos_via_navegador(tarefas)
+    else:
+        resultados = []
+        with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+            futs = {ex.submit(preco_ao_vivo, t[4]): t for t in tarefas}
+            for fut in concurrent.futures.as_completed(futs):
+                resultados.append((futs[fut], fut.result()))
 
     lidos = sum(1 for _, p in resultados if p)
     mudancas, updates = [], []

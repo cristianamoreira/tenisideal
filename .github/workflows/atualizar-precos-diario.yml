@@ -1,9 +1,11 @@
 name: Atualizar preços das lojas na planilha (diário)
 
+# NOTA (01/12/2026): as lojas bloqueiam requisições vindas de datacenter — do GitHub
+# Actions este script lê 0 preço (igual ao verificar_precos.py, que lê 0/194 há tempos).
+# A execução diária de verdade roda NO MAC da Cristiana via launchd
+# (~/Library/LaunchAgents/com.tenisideal.atualizar-precos.plist, 07:15 BRT, USAR_NAVEGADOR=1).
+# Aqui fica só o botão manual, para testes.
 on:
-  schedule:
-    - cron: '30 10 * * *'   # todo dia 07:30 BRT — meia hora ANTES da sincronização das 08:00,
-                            # assim o site já publica com os preços corrigidos do dia
   workflow_dispatch:         # botão para rodar na hora
     inputs:
       dry_run:
