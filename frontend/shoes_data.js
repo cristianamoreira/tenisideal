@@ -9,8 +9,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "acima1000",
-    "price": 1999.9,
-    "price_formatted": "R$ 1999,90",
+    "price": 1699.99,
+    "price_formatted": "R$ 1699,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -33,7 +33,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/3P8j6q3",
-        "price": 1999.99,
+        "price": 1699.99,
         "preco_pix": 0,
         "store": "ADIDAS",
         "label": "ADIDAS",
@@ -380,8 +380,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "300a600",
-    "price": 449.99,
-    "price_formatted": "R$ 449,99",
+    "price": 399.99,
+    "price_formatted": "R$ 399,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -404,7 +404,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vAGUD5",
-        "price": 449.99,
+        "price": 399.99,
         "preco_pix": 0,
         "store": "ADIDAS",
         "label": "ADIDAS",
@@ -3100,8 +3100,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "acima1000",
-    "price": 1300.0,
-    "price_formatted": "R$ 1300,00",
+    "price": 1234.99,
+    "price_formatted": "R$ 1234,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3125,7 +3125,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4v4DfN0",
-        "price": 1300.0,
+        "price": 1234.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3259,9 +3259,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "300a600",
-    "price": 315.77,
-    "price_formatted": "R$ 315,77",
+    "budget": "ate300",
+    "price": 299.99,
+    "price_formatted": "R$ 299,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3284,7 +3284,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4eeumtM",
-        "price": 315.78,
+        "price": 299.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3321,8 +3321,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 699.99,
-    "price_formatted": "R$ 699,99",
+    "price": 664.99,
+    "price_formatted": "R$ 664,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3345,7 +3345,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4g5JiwV",
-        "price": 700.0,
+        "price": 664.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3435,9 +3435,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "300a600",
-    "price": 409.99,
-    "price_formatted": "R$ 409,99",
+    "budget": "ate300",
+    "price": 259.99,
+    "price_formatted": "R$ 259,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3460,7 +3460,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 450.0,
+        "price": 259.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3595,9 +3595,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "acima1000",
-    "price": 1263.2,
-    "price_formatted": "R$ 1263,20",
+    "budget": "600a1000",
+    "price": 799.99,
+    "price_formatted": "R$ 799,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -3620,7 +3620,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-zoom-fly-6-feminino-058279.html%3Fcor%3DA1",
-        "price": 1263.2,
+        "price": 799.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3648,9 +3648,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "600a1000",
-    "price": 999.99,
-    "price_formatted": "R$ 999,99",
+    "budget": "300a600",
+    "price": 599.99,
+    "price_formatted": "R$ 599,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3674,7 +3674,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-structure-26-masculino-059302.html%3Fcor%3DIE",
-        "price": 1000.0,
+        "price": 599.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3817,9 +3817,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "acima1000",
-    "price": 1000.0,
-    "price_formatted": "R$ 1000,00",
+    "budget": "600a1000",
+    "price": 949.99,
+    "price_formatted": "R$ 949,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3843,7 +3843,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-vomero-18-feminino-060725.html%3Fcor%3DMT",
-        "price": 1000.0,
+        "price": 949.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3926,9 +3926,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "acima1000",
-    "price": 1000.0,
-    "price_formatted": "R$ 1000,00",
+    "budget": "600a1000",
+    "price": 699.99,
+    "price_formatted": "R$ 699,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3952,7 +3952,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vJFer5",
-        "price": 1000.0,
+        "price": 699.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
