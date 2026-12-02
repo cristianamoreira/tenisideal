@@ -126,6 +126,51 @@ jobs:
             *)         python3 gerar_arte_instagram.py ;;
           esac
 
+      - name: Publicar a mídia do dia no site (posts/)
+        run: |
+          # Mídia do banco já está pública em banco_posts/. Mídia gerada na hora
+          # (carrossel_*.png, arte_*.png, video_tiktok.mp4) vai para posts/DATA/.
+          if [ ! -f saida_do_dia.json ]; then
+            echo "Sem saida_do_dia.json — nada a hospedar."
+            exit 0
+          fi
+          TIPO=$(python3 -c "import saida_dia; print((saida_dia.ler_saida() or {}).get('tipo',''))")
+          if [ "$TIPO" = "carrossel_banco" ]; then
+            echo "Mídia do banco — já está pública no site."
+            exit 0
+          fi
+          DATA=$(date -u +%F)
+          python3 -c "import saida_dia; saida_dia.mover_para_posts('$DATA')"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "posts/$DATA"
+          git commit -m "Mídia do dia para publicação ($DATA) (automático)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            if [ "$i" = "3" ]; then
+              echo "::warning::Push da mídia falhou — a publicação de hoje será simulada/falhará com aviso."
+              exit 0
+            fi
+            sleep 15
+          done
+
+      - name: Publicar nas redes (dry-run até os tokens existirem)
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_CUPONS: ${{ secrets.EMAIL_CUPONS }}
+          EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+        run: |
+          if [ -f saida_do_dia.json ]; then
+            python3 publicar_redes.py || true
+          else
+            echo "Sem saída do dia — nada a publicar."
+          fi
+
       - name: Commitar a fila do banco (se consumiu carrossel)
         run: |
           git config user.name "github-actions[bot]"
