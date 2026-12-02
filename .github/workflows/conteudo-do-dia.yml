@@ -143,7 +143,7 @@ jobs:
           python3 -c "import saida_dia; saida_dia.mover_para_posts('$DATA')"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "posts/$DATA"
+          git add -f "posts/$DATA"  # -f: .gitignore ignora arte_*.png e video_tiktok.mp4
           git commit -m "Mídia do dia para publicação ($DATA) (automático)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push && break
