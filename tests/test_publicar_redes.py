@@ -74,3 +74,31 @@ def test_urls_fora_do_ar_falha_sem_excecao(monkeypatch):
     saida = {"tipo": "arte", "arquivos": ["arte.png"], "legenda": "leg", "assunto": "A"}
     r = pr.publicar(saida, CFG_COMPLETA)
     assert r["instagram"].startswith("FALHOU:")
+
+
+def test_saida_sem_arquivos_falha_sem_excecao():
+    r = pr.publicar({"tipo": "arte", "arquivos": [], "legenda": "l", "assunto": "a"}, CFG_COMPLETA)
+    assert r["instagram"].startswith("FALHOU:")
+
+
+def test_excecao_inesperada_vira_falhou(monkeypatch):
+    monkeypatch.setattr(pr, "aguardar_urls", lambda urls, **k: True)
+    monkeypatch.setattr(pr.meta_api, "publicar_imagem",
+                        lambda *a, **k: (_ for _ in ()).throw(RuntimeError("boom")))
+    r = pr.publicar({"tipo": "arte", "arquivos": ["a.png"], "legenda": "l", "assunto": "a"}, CFG_COMPLETA)
+    assert r["instagram"].startswith("FALHOU:")
+
+
+def test_so_tiktok_configurado_espera_deploy(monkeypatch):
+    chamadas = []
+    monkeypatch.setattr(pr, "aguardar_urls", lambda urls, **k: chamadas.append(urls) or True)
+    monkeypatch.setattr(pr.tiktok_api, "renovar_access_token", lambda ck, cs, rt: {"access_token": "at"})
+    monkeypatch.setattr(pr.tiktok_api, "enviar_rascunho", lambda at, url, t: "pub1")
+    cfg = dict(CFG_COMPLETA, meta_token="", ig_user_id="")
+    r = pr.publicar({"tipo": "video", "arquivos": ["v.mp4"], "legenda": "l", "assunto": "a"}, cfg)
+    assert chamadas, "aguardar_urls deveria ter sido chamada"
+    assert r["instagram"] == "SIMULADO" and r["tiktok"] == "pub1"
+
+
+def test_montar_urls_nao_corroi_caminhos_com_pontos():
+    assert pr.montar_urls([".hidden/a.png"], "https://s") == ["https://s/.hidden/a.png"]

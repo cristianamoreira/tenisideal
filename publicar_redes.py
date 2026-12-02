@@ -12,7 +12,6 @@ import os
 import sys
 import json
 import time
-import base64
 import datetime
 import urllib.request
 
@@ -39,7 +38,7 @@ def montar_urls(arquivos, base_url):
     urls = []
     for a in arquivos:
         rel = os.path.relpath(a, RAIZ) if os.path.isabs(a) else a
-        rel = rel.lstrip("./")
+        rel = rel[2:] if rel.startswith("./") else rel
         urls.append(f"{base_url}/{rel}")
     return urls
 
@@ -67,20 +66,20 @@ def aguardar_urls(urls, tentativas=30, intervalo=10):
 def _instagram(saida, urls, cfg):
     if cfg["dry_run"] or not (cfg["meta_token"] and cfg["ig_user_id"]):
         print(f"[SIMULADO] Instagram {saida['tipo']}: {len(urls)} mídia(s), "
-              f"legenda {len(saida['legenda'])} chars")
+              f"legenda {len(saida.get('legenda', ''))} chars")
         for u in urls:
             print(f"  [SIMULADO] mídia: {u}")
         return "SIMULADO"
     try:
         if saida["tipo"] == "video":
             return meta_api.publicar_reel(cfg["ig_user_id"], cfg["meta_token"],
-                                          urls[0], saida["legenda"])
+                                          urls[0], saida.get("legenda", ""))
         if len(urls) == 1:
             return meta_api.publicar_imagem(cfg["ig_user_id"], cfg["meta_token"],
-                                            urls[0], saida["legenda"])
+                                            urls[0], saida.get("legenda", ""))
         return meta_api.publicar_carrossel(cfg["ig_user_id"], cfg["meta_token"],
-                                           urls, saida["legenda"])
-    except meta_api.MetaApiErro as e:
+                                           urls, saida.get("legenda", ""))
+    except Exception as e:
         return f"FALHOU: {e}"
 
 
@@ -96,17 +95,25 @@ def _tiktok(saida, urls, cfg):
                                               cfg["tiktok_client_secret"],
                                               cfg["tiktok_refresh_token"])
         return tiktok_api.enviar_rascunho(tok["access_token"], urls[0],
-                                          saida["assunto"])
-    except tiktok_api.TikTokErro as e:
+                                          saida.get("assunto", ""))
+    except Exception as e:
         return f"FALHOU: {e}"
 
 
 def publicar(saida, cfg):
+    if not saida.get("arquivos"):
+        return {"instagram": "FALHOU: saída sem arquivos", "tiktok": None}
     urls = montar_urls(saida["arquivos"], cfg["base_url"])
-    simulando = cfg["dry_run"] or not (cfg["meta_token"] and cfg["ig_user_id"])
-    if not simulando and not aguardar_urls(urls):
+    eh_video = saida.get("tipo") == "video"
+    simulando_ig = cfg["dry_run"] or not (cfg["meta_token"] and cfg["ig_user_id"])
+    simulando_tk = cfg["dry_run"] or not (cfg["tiktok_client_key"]
+                                          and cfg["tiktok_client_secret"]
+                                          and cfg["tiktok_refresh_token"])
+    # espera o deploy se QUALQUER publicação real vai acontecer
+    publica_real = (not simulando_ig) or (eh_video and not simulando_tk)
+    if publica_real and not aguardar_urls(urls):
         msg = "FALHOU: mídia não ficou pública a tempo (deploy do site)"
-        return {"instagram": msg, "tiktok": msg if saida["tipo"] == "video" else None}
+        return {"instagram": msg, "tiktok": msg if eh_video else None}
     return {"instagram": _instagram(saida, urls, cfg),
             "tiktok": _tiktok(saida, urls, cfg)}
 
@@ -124,7 +131,7 @@ def _alertar_falha(resultado, saida):
     body = {"sender": {"email": os.environ.get("EMAIL_REMETENTE") or "cupons@tenisideal.com.br",
                        "name": "Publicador - Tênis Ideal"},
             "to": [{"email": email}],
-            "subject": f"⚠️ Publicação automática falhou — {saida['assunto']} — "
+            "subject": f"⚠️ Publicação automática falhou — {saida.get('assunto', '')} — "
                        f"{datetime.date.today().strftime('%d/%m')}",
             "htmlContent": (f"<p>A publicação automática de hoje falhou. "
                             f"<b>Poste manualmente</b> usando o e-mail do conteúdo do dia.</p>"
@@ -142,17 +149,24 @@ def _alertar_falha(resultado, saida):
 
 
 def main():
-    saida = saida_dia.ler_saida()
+    try:
+        saida = saida_dia.ler_saida()
+    except Exception:
+        print("::warning::saida_do_dia.json corrompido — nada publicado")
+        sys.exit(0)
     if not saida:
         print("Sem saida_do_dia.json — nada a publicar (dia de folga ou gerador falhou).")
         sys.exit(2)
-    cfg = carregar_cfg()
-    r = publicar(saida, cfg)
-    print(f"📣 Resultado: {json.dumps(r, ensure_ascii=False)}")
-    teve_falha = any(v and str(v).startswith("FALHOU") for v in r.values())
-    if teve_falha:
-        print(f"::warning::Publicação com falha: {r} — e-mail de alerta enviado; poste manualmente.")
-        _alertar_falha(r, saida)
+    try:
+        cfg = carregar_cfg()
+        r = publicar(saida, cfg)
+        print(f"📣 Resultado: {json.dumps(r, ensure_ascii=False)}")
+        teve_falha = any(v and str(v).startswith("FALHOU") for v in r.values())
+        if teve_falha:
+            _alertar_falha(r, saida)
+            print(f"::warning::falhas na publicação: {r} (alerta por e-mail tentado); poste manualmente.")
+    except Exception as e:
+        print(f"::warning::erro inesperado no publicador: {e}")
     sys.exit(0)
 
 
