@@ -1,0 +1,41 @@
+name: Atualizar preços das lojas na planilha (diário)
+
+on:
+  schedule:
+    - cron: '30 10 * * *'   # todo dia 07:30 BRT — meia hora ANTES da sincronização das 08:00,
+                            # assim o site já publica com os preços corrigidos do dia
+  workflow_dispatch:         # botão para rodar na hora
+    inputs:
+      dry_run:
+        description: 'Simulação (não escreve na planilha)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  atualizar-precos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: pip install gspread google-auth
+
+      - name: Criar credenciais da planilha (do secret)
+        env:
+          GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+        run: echo "$GOOGLE_CREDENTIALS" > credenciais.json
+
+      - name: Ler preços ao vivo nas lojas e corrigir a planilha
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_CUPONS: ${{ secrets.EMAIL_CUPONS }}
+          EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python3 atualizar_precos.py
