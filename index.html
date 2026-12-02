@@ -2700,8 +2700,17 @@
         </div>
         <button class="bretry" id="btnRetry">↺ Refazer Quiz</button>
       </div>
-      <p class="affnote">* Os links são de afiliado. Ao comprar você ajuda a manter o serviço gratuito, sem custo
-        adicional. Preços e disponibilidade podem variar.</p>
+      <p class="affnote" id="affNote">* Os links são de afiliado. Ao comprar você ajuda a manter o serviço gratuito, sem custo
+        adicional. Preços e disponibilidade podem variar — confira o valor final no site da loja.</p>
+      <script>
+        // Selo de transparência: mostra quando os preços foram consultados (data gerada pelo sync diário)
+        (function () {
+          if (typeof SHOES_UPDATED_AT !== 'undefined' && SHOES_UPDATED_AT) {
+            var n = document.getElementById('affNote');
+            if (n) n.textContent += ' Preços consultados em ' + SHOES_UPDATED_AT + '.';
+          }
+        })();
+      </script>
 
       <!-- STORY TEMPLATE (Hidden) -->
       <div id="storyTemplate" style="position:fixed; left:-9999px; top:0; width:1080px; height:1920px; background:linear-gradient(135deg, #FF4500, #ff8c00); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; font-family:'Inter', sans-serif; padding:80px; box-sizing:border-box; z-index:-9999;">

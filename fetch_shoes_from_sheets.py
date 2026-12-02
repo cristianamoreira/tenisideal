@@ -11,6 +11,7 @@ import json
 import re
 import unicodedata
 import urllib.parse
+from datetime import datetime, timezone, timedelta
 import gspread
 from google.oauth2.service_account import Credentials
 
@@ -215,7 +216,11 @@ def fetch_shoes():
     print("\n🔎 Verificando duplicatas...")
     shoes = dedupe(shoes)
 
-    out = "// Sincronizado de Google Sheets (Catálogo)\nvar SHOES = " + \
+    # Data da sincronização (horário de Brasília) para o selo "preços consultados em"
+    data_sync = datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y')
+    out = "// Sincronizado de Google Sheets (Catálogo)\n" + \
+          "var SHOES_UPDATED_AT = \"" + data_sync + "\";\n" + \
+          "var SHOES = " + \
           json.dumps(shoes, ensure_ascii=False, indent=2) + ";"
     with open('frontend/shoes_data.js', 'w', encoding='utf-8') as f:
         f.write(out)
