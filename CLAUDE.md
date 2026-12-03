@@ -63,7 +63,10 @@ Ter=arte · Qua=vídeo · Qui=arte · Sex=arte(cupom) · Sáb=carrossel · Dom=a
 motivacional ("longão"). Nos dias de carrossel, consome primeiro o banco de
 pré-aprovados (`banco_posts/`, ver README de lá); se vazio, gera na hora.
 Toda copy passa pelo `revisor_copy.py` (gramática pt-BR + regras de estilo,
-fail-open). Specs: `docs/superpowers/specs/2026-11-04-publicacao-automatica-redes-design.md`.
+fail-open). Após gerar/enviar, o workflow hospeda a mídia em `posts/` (commit) e roda
+`publicar_redes.py` (Instagram Graph + TikTok rascunho; SIMULADO até os
+secrets `META_ACCESS_TOKEN`/`IG_USER_ID` existirem — ver SETUP_META_TOKENS.md).
+Specs: `docs/superpowers/specs/2026-11-04-publicacao-automatica-redes-design.md`.
 
 ## Running things locally
 
