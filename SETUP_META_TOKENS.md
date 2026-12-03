@@ -33,8 +33,10 @@ Na resposta, na Página "Tênis Ideal":
 
 ## 6. Teste controlado
     gh workflow run conteudo-do-dia.yml -R cristianamoreira/tenisideal -f tipo=arte
-Conferir: log do step "Publicar nas redes" com id do post + post no feed do
-@tenisideal_br. A partir daí o rodízio diário publica sozinho.
+Acompanhar: `gh run watch -R cristianamoreira/tenisideal` (ou aba Actions no
+GitHub). Conferir: log do step "Publicar nas redes (dry-run até os tokens
+existirem)" com o id do post + post no feed do @tenisideal_br.
+A partir daí o rodízio diário publica sozinho.
 
 ## TikTok (depois)
 1. developers.tiktok.com → registrar app → produto "Content Posting API"
