@@ -29,7 +29,7 @@ def carregar_cfg():
         tiktok_client_key=os.environ.get("TIKTOK_CLIENT_KEY", ""),
         tiktok_client_secret=os.environ.get("TIKTOK_CLIENT_SECRET", ""),
         tiktok_refresh_token=os.environ.get("TIKTOK_REFRESH_TOKEN", ""),
-        base_url=os.environ.get("BASE_URL", "https://tenisideal.com.br"),
+        base_url=os.environ.get("BASE_URL", "https://www.tenisideal.com.br"),
         dry_run=os.environ.get("PUBLICAR_DRY_RUN", "") == "1",
     )
 

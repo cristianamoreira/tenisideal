@@ -144,7 +144,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -f "posts/$DATA"  # -f: .gitignore ignora arte_*.png e video_tiktok.mp4
-          git commit -m "Mídia do dia para publicação ($DATA) (automático)"
+          git diff --cached --quiet || git commit -m "Mídia do dia para publicação ($DATA) (automático)"
           for i in 1 2 3; do
             git pull --rebase origin main && git push && break
             if [ "$i" = "3" ]; then

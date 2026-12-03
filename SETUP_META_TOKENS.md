@@ -40,9 +40,16 @@ A partir daí o rodízio diário publica sozinho.
 
 ## TikTok (depois)
 1. developers.tiktok.com → registrar app → produto "Content Posting API"
-2. Login Kit para obter refresh token do @tenisideal (escopo video.upload)
-3. Secrets: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN
-4. Sem auditoria: vídeo chega como RASCUNHO no app (confirmar em 2 toques)
+2. **Verificar a URL property**: no portal do app, registrar e verificar o
+   prefixo `https://www.tenisideal.com.br/` (com www — o domínio sem www
+   redireciona e o PULL_FROM_URL do TikTok recusa URL não verificada)
+3. Login Kit para obter refresh token do @tenisideal (escopo video.upload)
+4. Secrets: TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN
+5. Sem auditoria: vídeo chega como RASCUNHO no app (confirmar em 2 toques)
+6. Atenção ao refresh token: expira em ~365 dias e a ByteDance pode
+   rotacioná-lo (a resposta da renovação traz um novo). Anotar a data do
+   setup; se a publicação TikTok começar a falhar com erro de token,
+   refazer o Login Kit e atualizar o secret TIKTOK_REFRESH_TOKEN
 
 ## Se o token for invalidado algum dia
 O vigia mensal (verificar-token-meta.yml) avisa por e-mail. Refazer os
