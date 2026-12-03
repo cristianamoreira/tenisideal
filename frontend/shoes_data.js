@@ -4969,5 +4969,378 @@ var SHOES = [
     ],
     "description": "Tecnologia Charged no solado para amortecimento responsivo e retorno de energia. Cabedal em mesh respirável para conforto em treinos diários",
     "reason": "Tecnologia Charged no solado para amortecimento responsivo e retorno de energia. Cabedal em mesh respirável para conforto em treinos diários"
+  },
+  {
+    "brand": "OLYMPIKUS",
+    "name": "Corre 4",
+    "slug": "olympikus-corre-4-680c",
+    "sexo": [
+      "unissex"
+    ],
+    "budget": "300a600",
+    "price": 549.99,
+    "price_formatted": "R$ 549,99",
+    "levels": [
+      "iniciante",
+      "intermediario"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Avulcabras.vteximg.com.br%2Farquivos%2Fids%2F294534_2&feedId=51837&k=ee4a7394312dbb5402d790559d16c1355be0d40f",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=45457304389&a=2800712&m=17698",
+        "price": 549.99,
+        "preco_pix": 0,
+        "store": "OLYMPIKUS",
+        "label": "OLYMPIKUS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Amortecimento",
+      "Custo-benefício",
+      "Eleva Pro"
+    ],
+    "description": "Geração anterior do tênis mais usado pelos corredores brasileiros no Strava. Tecnologia Eleva Pro com preço reduzido.",
+    "reason": "Geração anterior do tênis mais usado pelos corredores brasileiros no Strava. Tecnologia Eleva Pro com preço reduzido."
+  },
+  {
+    "brand": "OLYMPIKUS",
+    "name": "Corre Turbo",
+    "slug": "olympikus-corre-turbo-6441",
+    "sexo": [
+      "unissex"
+    ],
+    "budget": "600a1000",
+    "price": 699.99,
+    "price_formatted": "R$ 699,99",
+    "levels": [
+      "intermediario",
+      "avancado"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Avulcabras.vteximg.com.br%2Farquivos%2Fids%2F322074_2&feedId=51837&k=a831c88a477ed83a1b639c05ee407bc3b58f8b18",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=45459765521&a=2800712&m=17698",
+        "price": 699.99,
+        "preco_pix": 0,
+        "store": "OLYMPIKUS",
+        "label": "OLYMPIKUS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Performance",
+      "Leveza",
+      "TPEE"
+    ],
+    "description": "Versão de alta performance da linha Corre, com entressola NT-X 2.0 em TPEE para treinos fortes e provas.",
+    "reason": "Versão de alta performance da linha Corre, com entressola NT-X 2.0 em TPEE para treinos fortes e provas."
+  },
+  {
+    "brand": "OLYMPIKUS",
+    "name": "Veloz 4",
+    "slug": "olympikus-veloz-4-b3e8",
+    "sexo": [
+      "unissex"
+    ],
+    "budget": "300a600",
+    "price": 379.99,
+    "price_formatted": "R$ 379,99",
+    "levels": [
+      "iniciante",
+      "intermediario"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Avulcabras.vteximg.com.br%2Farquivos%2Fids%2F375781_2&feedId=51837&k=cf4a2a4ff04f7d5db9848d5ebb34f55e841f6fa6",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=45353866410&a=2800712&m=17698",
+        "price": 379.99,
+        "preco_pix": 0,
+        "store": "OLYMPIKUS",
+        "label": "OLYMPIKUS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Leveza",
+      "Custo-benefício"
+    ],
+    "description": "Leve e acessível, ideal para treinos diários e quem está começando sem abrir mão de resposta na passada.",
+    "reason": "Leve e acessível, ideal para treinos diários e quem está começando sem abrir mão de resposta na passada."
+  },
+  {
+    "brand": "OLYMPIKUS",
+    "name": "Corre Max",
+    "slug": "olympikus-corre-max-ae81",
+    "sexo": [
+      "unissex"
+    ],
+    "budget": "300a600",
+    "price": 549.99,
+    "price_formatted": "R$ 549,99",
+    "levels": [
+      "iniciante",
+      "intermediario",
+      "avancado"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Avulcabras.vteximg.com.br%2Farquivos%2Fids%2F292739_2&feedId=51837&k=17ed44fa5675d351f6a0981362b40cfc5e0b3341",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=38859062459&a=2800712&m=17698",
+        "price": 549.99,
+        "preco_pix": 0,
+        "store": "OLYMPIKUS",
+        "label": "OLYMPIKUS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Amortecimento",
+      "Conforto",
+      "Eleva Pro"
+    ],
+    "description": "O máximo amortecimento da linha Corre: Eleva Pro e cabedal Hypersox para rodagens longas com conforto.",
+    "reason": "O máximo amortecimento da linha Corre: Eleva Pro e cabedal Hypersox para rodagens longas com conforto."
+  },
+  {
+    "brand": "ADIDAS",
+    "name": "Adizero EVO SL",
+    "slug": "adidas-adizero-evo-sl-60ac",
+    "sexo": [
+      "masculino"
+    ],
+    "budget": "acima1000",
+    "price": 1099.99,
+    "price_formatted": "R$ 1099,99",
+    "levels": [
+      "intermediario",
+      "avancado"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffc87c1d6fe0e4250969e3eb940a883d2_faec%2FTenis_Adizero_EVO_SL_Prata_KI3381_db01_00_standard.tiff.jpg&feedId=95015&k=e53d7ec7c98eb956f76cf8e5c2d806929afe6055",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=46244428677&a=2800712&m=79926",
+        "price": 1099.99,
+        "preco_pix": 0,
+        "store": "ADIDAS",
+        "label": "ADIDAS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Leveza",
+      "Performance",
+      "Lightstrike Pro"
+    ],
+    "description": "Espuma Lightstrike Pro do Adios Pro em um tênis de treino leve e rápido. Um dos modelos mais desejados de 2026.",
+    "reason": "Espuma Lightstrike Pro do Adios Pro em um tênis de treino leve e rápido. Um dos modelos mais desejados de 2026."
+  },
+  {
+    "brand": "ADIDAS",
+    "name": "Boost Run",
+    "slug": "adidas-boost-run-e1f0",
+    "sexo": [
+      "feminino"
+    ],
+    "budget": "300a600",
+    "price": 499.99,
+    "price_formatted": "R$ 499,99",
+    "levels": [
+      "iniciante",
+      "intermediario"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F7a30fa41a86b4541b5b448d2afd44de2_9366%2FTenis_BOOST_RUN_W_Preto_KJ0963_01_00_standard.jpg&feedId=95015&k=ae1dd36aa5ce58ddab5329d770e4468428163439",
+    "affiliate_links": {
+      "oficial": {
+        "url": "https://www.awin1.com/pclick.php?p=46606668713&a=2800712&m=79926",
+        "price": 499.99,
+        "preco_pix": 0,
+        "store": "ADIDAS",
+        "label": "ADIDAS",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Boost",
+      "Amortecimento",
+      "Custo-benefício"
+    ],
+    "description": "Entressola Light Boost 30% mais leve com retorno de energia, em um dos preços mais acessíveis da adidas para correr.",
+    "reason": "Entressola Light Boost 30% mais leve com retorno de energia, em um dos preços mais acessíveis da adidas para correr."
+  },
+  {
+    "brand": "ASICS",
+    "name": "Gel-Nagoya 8",
+    "slug": "asics-gel-nagoya-8-f9b7",
+    "sexo": [
+      "masculino"
+    ],
+    "budget": "300a600",
+    "price": 417.89,
+    "price_formatted": "R$ 417,89",
+    "levels": [
+      "iniciante",
+      "intermediario"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://m.media-amazon.com/images/I/51D8zZJTSnL._AC_UL320_.jpg",
+    "affiliate_links": {
+      "amazon": {
+        "url": "https://www.amazon.com.br/dp/B0GKQJV5CK?tag=tenisideal26-20",
+        "price": 417.89,
+        "store": "Amazon",
+        "label": "Amazon",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Amortecimento",
+      "Custo-benefício",
+      "AmpliFoam"
+    ],
+    "description": "AmpliFoam Plus e GEL no calcanhar com ótimo preço: a porta de entrada da ASICS para treinos diários.",
+    "reason": "AmpliFoam Plus e GEL no calcanhar com ótimo preço: a porta de entrada da ASICS para treinos diários."
+  },
+  {
+    "brand": "ASICS",
+    "name": "Gel-Excite 11",
+    "slug": "asics-gel-excite-11-0ab5",
+    "sexo": [
+      "masculino"
+    ],
+    "budget": "300a600",
+    "price": 303.6,
+    "price_formatted": "R$ 303,60",
+    "levels": [
+      "iniciante"
+    ],
+    "pisada": [
+      "neutra",
+      "supinada"
+    ],
+    "terreno": [
+      "asfalto",
+      "esteira",
+      "mista"
+    ],
+    "distancia": [
+      "curta",
+      "media",
+      "longa"
+    ],
+    "photo": "https://m.media-amazon.com/images/I/61N4H0a6wzL._AC_UL320_.jpg",
+    "affiliate_links": {
+      "amazon": {
+        "url": "https://www.amazon.com.br/dp/B0G5BM13B7?tag=tenisideal26-20",
+        "price": 303.6,
+        "store": "Amazon",
+        "label": "Amazon",
+        "installments": "-"
+      }
+    },
+    "tags": [
+      "Amortecimento",
+      "Conforto",
+      "AmpliFoam"
+    ],
+    "description": "Leve e macio com GEL e AmpliFoam, perfeito para corridas leves, caminhadas e quem está começando.",
+    "reason": "Leve e macio com GEL e AmpliFoam, perfeito para corridas leves, caminhadas e quem está começando."
   }
 ];
