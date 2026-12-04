@@ -83,11 +83,11 @@ def processar(token):
         return False, (f"A renovação do token falhou ({e}). Se o login foi feito há menos "
                        "de 24h, ignore; senão, refaça o login do Instagram.")
     if novo != token:
-        print(f"::add-mask::{novo}")
+        print(f"::add-mask::{novo}", flush=True)
         if not _salvar_secret(novo):
             return False, ("O Instagram devolveu um token NOVO e não consegui salvá-lo "
                            "(falta o secret GH_PAT_SECRETS ou ele expirou). Atualize o "
-                           "secret META_ACCESS_TOKEN refazendo o passo 3 do SETUP_META_TOKENS.md.")
+                           "secret META_ACCESS_TOKEN refazendo os passos 2 e 5 do SETUP_META_TOKENS.md. URGENTE: o token antigo pode parar de funcionar a qualquer momento.")
         print("Token novo salvo no secret META_ACCESS_TOKEN.")
     return avaliar_validade(expires_in)
 

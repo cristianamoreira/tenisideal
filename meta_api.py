@@ -5,7 +5,7 @@ Usa graph.instagram.com: o token vem do login direto do @tenisideal_br e NÃO
 depende de Página do Facebook vinculada. O token de longa duração vale 60 dias
 e é renovado por renovar_token() (workflow quinzenal verificar-token-meta.yml).
 
-Fluxo da API (v21.0): criar container de mídia -> aguardar processamento
+Fluxo da API (v24.0): criar container de mídia -> aguardar processamento
 (status_code FINISHED) -> media_publish. Carrossel: containers filhos
 (is_carousel_item) -> container CAROUSEL com children -> publish.
 
@@ -18,7 +18,7 @@ import time
 import urllib.parse
 import urllib.request
 
-GRAPH = os.environ.get("META_GRAPH_URL", "https://graph.instagram.com/v21.0")
+GRAPH = os.environ.get("META_GRAPH_URL", "https://graph.instagram.com/v24.0")
 REFRESH_URL = "https://graph.instagram.com/refresh_access_token"
 TENTATIVAS_STATUS = 30   # x 10s = até 5 min de processamento (Reels demoram)
 INTERVALO_STATUS = 10
