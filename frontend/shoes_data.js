@@ -4978,8 +4978,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 549.99,
-    "price_formatted": "R$ 549,99",
+    "price": 449.99,
+    "price_formatted": "R$ 449,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -5002,7 +5002,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=45457304389&a=2800712&m=17698",
-        "price": 549.99,
+        "price": 449.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
@@ -5024,9 +5024,9 @@ var SHOES = [
     "sexo": [
       "unissex"
     ],
-    "budget": "600a1000",
-    "price": 699.99,
-    "price_formatted": "R$ 699,99",
+    "budget": "300a600",
+    "price": 599.99,
+    "price_formatted": "R$ 599,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -5049,7 +5049,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=45459765521&a=2800712&m=17698",
-        "price": 699.99,
+        "price": 599.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
@@ -5118,8 +5118,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 549.99,
-    "price_formatted": "R$ 549,99",
+    "price": 399.99,
+    "price_formatted": "R$ 399,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -5143,7 +5143,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=38859062459&a=2800712&m=17698",
-        "price": 549.99,
+        "price": 399.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
