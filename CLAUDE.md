@@ -64,8 +64,11 @@ motivacional ("longão"). Nos dias de carrossel, consome primeiro o banco de
 pré-aprovados (`banco_posts/`, ver README de lá); se vazio, gera na hora.
 Toda copy passa pelo `revisor_copy.py` (gramática pt-BR + regras de estilo,
 fail-open). Após gerar/enviar, o workflow hospeda a mídia em `posts/` (commit) e roda
-`publicar_redes.py` (Instagram Graph + TikTok rascunho; SIMULADO até os
-secrets `META_ACCESS_TOKEN`/`IG_USER_ID` existirem — ver SETUP_META_TOKENS.md).
+`publicar_redes.py` (Instagram API com login do Instagram em graph.instagram.com,
+sem Página do Facebook + TikTok rascunho; SIMULADO até os secrets
+`META_ACCESS_TOKEN`/`IG_USER_ID` existirem — ver SETUP_META_TOKENS.md). O token
+do Instagram vale 60 dias e é renovado nos dias 1 e 15 por
+`verificar_token_meta.py` (salva token novo via secret `GH_PAT_SECRETS`).
 Specs: `docs/superpowers/specs/2026-11-04-publicacao-automatica-redes-design.md`.
 
 ## Running things locally
