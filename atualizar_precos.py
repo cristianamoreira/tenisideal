@@ -197,7 +197,17 @@ def enviar_email(mudancas, lidos, total):
 
 
 def main():
-    ws = conectar()
+    import time
+    for tentativa in range(1, 6):
+        try:
+            ws = conectar()
+            valores_teste = ws.row_values(1)
+            break
+        except Exception as e:
+            print(f"  ⚠️ conexão com a planilha falhou (tentativa {tentativa}/5): {type(e).__name__}")
+            if tentativa == 5:
+                raise
+            time.sleep(60 * tentativa)
     valores = ws.get_all_values()
     header = valores[0]
     col = {nome: i for i, nome in enumerate(header)}
@@ -251,8 +261,20 @@ def main():
 
     print(f"\nLinks lidos com preço: {lidos}/{len(tarefas)} | Atualizações: {len(mudancas)}")
     if updates and not DRY_RUN:
-        ws.update_cells(updates, value_input_option="USER_ENTERED")
-        print(f"✅ {len(updates)} célula(s) atualizadas na planilha.")
+        # O Mac pode estar acordando do sono às 07:15 e a rede oscilar: tenta de novo
+        # com conexão nova antes de desistir (em 03/12 o update se perdeu por timeout).
+        import time
+        for tentativa in range(1, 6):
+            try:
+                ws = conectar() if tentativa > 1 else ws
+                ws.update_cells(updates, value_input_option="USER_ENTERED")
+                print(f"✅ {len(updates)} célula(s) atualizadas na planilha.")
+                break
+            except Exception as e:
+                print(f"  ⚠️ gravação falhou (tentativa {tentativa}/5): {type(e).__name__}")
+                if tentativa == 5:
+                    raise
+                time.sleep(60 * tentativa)
     elif updates:
         print("(DRY_RUN=1 — nada foi escrito na planilha)")
     if not DRY_RUN:
