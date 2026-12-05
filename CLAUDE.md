@@ -58,9 +58,11 @@ Emails go through **Brevo**; coupons/products come from the **Awin** API (publis
 
 ### Conteúdo diário e banco de posts
 
-`conteudo-do-dia.yml` (diário 12:00 UTC) publica o rodízio: Seg=carrossel ·
-Ter=arte · Qua=vídeo · Qui=arte · Sex=arte(cupom) · Sáb=carrossel · Dom=arte
-motivacional ("longão"). Nos dias de carrossel, consome primeiro o banco de
+`conteudo-do-dia.yml` (diário 12:00 UTC) publica o rodízio (desde 12/2026, 3 Reels
+por semana para crescer a conta, que tinha 2 seguidores): Seg=carrossel ·
+Ter=vídeo · Qua=arte(destaque) · Qui=vídeo · Sex=arte(Seleção Amazon) ·
+Sáb=carrossel · Dom=vídeo. A arte motivacional de domingo ("longão") saiu do
+rodízio mas segue disponível com `FORMATO_ARTE=motivacional`. Nos dias de carrossel, consome primeiro o banco de
 pré-aprovados (`banco_posts/`, ver README de lá); se vazio, gera na hora.
 Toda copy passa pelo `revisor_copy.py` (gramática pt-BR + regras de estilo,
 fail-open). Após gerar/enviar, o workflow hospeda a mídia em `posts/` (commit) e roda

@@ -35,7 +35,8 @@ jobs:
         id: tipo
         run: |
           # Calendario fixo por dia da semana (7 posts/semana)
-          #   Seg=carrossel  Ter=arte  Qua=video  Qui=arte  Sex=arte(cupom)  Sab=carrossel  Dom=arte motivacional
+          #   Seg=carrossel  Ter=video  Qua=arte(destaque)  Qui=video  Sex=arte(Seleção Amazon)  Sab=carrossel  Dom=video
+          #   (3 Reels/semana desde 12/2026: é o formato que alcança quem ainda não segue a conta)
           FORCADO="${{ github.event.inputs.tipo }}"
           if [ -n "$FORCADO" ]; then
             TIPO="$FORCADO"
@@ -43,12 +44,12 @@ jobs:
             DOW=$(date -u +%u)   # 1=Seg ... 7=Dom
             case $DOW in
               1) TIPO=carrossel ;;
-              2) TIPO=arte ;;
-              3) TIPO=video ;;
-              4) TIPO=arte ;;
+              2) TIPO=video ;;
+              3) TIPO=arte ;;
+              4) TIPO=video ;;
               5) TIPO=arte ;;
               6) TIPO=carrossel ;;
-              7) TIPO=domingo ;;
+              7) TIPO=video ;;
             esac
           fi
           echo "tipo=$TIPO" >> "$GITHUB_OUTPUT"

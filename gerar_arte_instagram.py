@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Robô de arte diária do Instagram — RODÍZIO de 4 formatos (HTML -> screenshot via Chrome).
 
-Cada dia manda 1 formato diferente, com legenda pronta, no e-mail:
-  Seg=Destaque · Ter=Comparativo · Qua=Tênis dos Sonhos · Qui=Destaque
-  Sex=Ofertas Amazon · Sáb=Comparativo · Dom=Tênis dos Sonhos
+Manda 1 formato por dia de arte, com legenda pronta, no e-mail. No rodízio
+atual (conteudo-do-dia.yml) os dias de arte são Qua=Destaque e Sex=Seleção
+Amazon; os demais formatos rodam forçando FORMATO_ARTE.
 Estilo inspirado no @teniscerto: fundo escuro premium, fotos reais recortadas, identidade.
 O site é um QUIZ (não loja) — o CTA sempre leva pro quiz.
 
@@ -29,7 +29,8 @@ import saida_dia
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/120 Safari/537.36"}
 
-SCHEDULE = ["destaque", "comparativo", "sonhos", "destaque", "amazon", "comparativo", "sonhos"]  # Seg..Dom
+# Seg..Dom. No rodízio atual (conteudo-do-dia.yml) só Qua e Sex são dia de arte.
+SCHEDULE = ["destaque", "comparativo", "destaque", "destaque", "amazon", "comparativo", "sonhos"]
 
 # Frases do post motivacional de domingo ("dia de longão"). Pré-revisadas:
 # zero risco de erro de português. A palavra entre *asteriscos* ganha destaque.
