@@ -1,7 +1,8 @@
 name: Atualizar preços das lojas na planilha (diário)
 
 # Divisão de trabalho dos robôs de preço (01/12/2026):
-# - AQUI (diário 10:30 UTC): atualizar_precos_awin.py — feed OFICIAL da Awin para Nike e
+# - AQUI (diário 10:30 UTC): Netshoes via catálogo Rakuten (atualizar_precos_rakuten.py) e
+#   atualizar_precos_awin.py — feed OFICIAL da Awin para Nike e
 #   Adidas (lojas que bloqueiam navegador). API funciona de datacenter.
 # - NO MAC da Cristiana (launchd 07:15 BRT): atualizar_precos.py com USAR_NAVEGADOR=1 —
 #   lê o site ao vivo de Mizuno/Olympikus (promoções que o feed demora a refletir).
@@ -45,3 +46,14 @@ jobs:
           EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: python3 atualizar_precos_awin.py
+
+      - name: Atualizar preços da Netshoes pelo catálogo da Rakuten (FTP)
+        if: always()
+        env:
+          RAKUTEN_FTP_USER: ${{ secrets.RAKUTEN_FTP_USER }}
+          RAKUTEN_FTP_PASS: ${{ secrets.RAKUTEN_FTP_PASS }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_CUPONS: ${{ secrets.EMAIL_CUPONS }}
+          EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
+        run: python3 atualizar_precos_rakuten.py
