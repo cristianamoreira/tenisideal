@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "04/12/2026";
+var SHOES_UPDATED_AT = "05/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -1342,8 +1342,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 199.99,
-    "price_formatted": "R$ 199,99",
+    "price": 189.9,
+    "price_formatted": "R$ 189,90",
     "levels": [
       "iniciante"
     ],
@@ -1372,7 +1372,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-speed-lite-masculino-SFK-06IV-156",
-        "price": 199.99,
+        "price": 189.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1394,8 +1394,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "300a600",
-    "price": 474.99,
-    "price_formatted": "R$ 474,99",
+    "price": 499.99,
+    "price_formatted": "R$ 499,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1425,7 +1425,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-float-maxxi-2-pro-feminino-verde%2Bcinza-I6E-6324-430",
-        "price": 474.99,
+        "price": 499.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3200,8 +3200,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 337.49,
-    "price_formatted": "R$ 337,49",
+    "price": 347.36,
+    "price_formatted": "R$ 347,36",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3224,7 +3224,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vag1pL",
-        "price": 337.49,
+        "price": 379.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3436,8 +3436,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 324.99,
-    "price_formatted": "R$ 324,99",
+    "price": 359.99,
+    "price_formatted": "R$ 359,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3460,7 +3460,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 324.99,
+        "price": 359.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3648,9 +3648,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "300a600",
-    "price": 599.99,
-    "price_formatted": "R$ 599,99",
+    "budget": "600a1000",
+    "price": 659.99,
+    "price_formatted": "R$ 659,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3674,7 +3674,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-structure-26-masculino-059302.html%3Fcor%3DIE",
-        "price": 599.99,
+        "price": 659.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -4081,7 +4081,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-challenger-5-masculino-branco%2Bvermelho-2I2-9103-024",
-        "price": 329.9,
+        "price": 299.0,
         "preco_pix": 233.66,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4343,8 +4343,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 549.79,
-    "price_formatted": "R$ 549,79",
+    "price": 499.99,
+    "price_formatted": "R$ 499,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4382,7 +4382,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-grafeno-3-2I3-1637-412",
-        "price": 549.79,
+        "price": 499.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4902,7 +4902,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-skechers-go-run-consistent-2-masculino-preto%2Bbranco-EUZ-9408-026",
-        "price": 356.91,
+        "price": 419.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4923,9 +4923,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "300a600",
-    "price": 309.99,
-    "price_formatted": "R$ 309,99",
+    "budget": "ate300",
+    "price": 279.99,
+    "price_formatted": "R$ 279,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4955,7 +4955,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-de-corrida-under-armour-charged-skyline-4-feminino-R5M-29UG-018",
-        "price": 329.99,
+        "price": 279.99,
         "preco_pix": 294.49,
         "store": "Netshoes",
         "label": "Netshoes",
