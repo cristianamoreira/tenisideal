@@ -70,8 +70,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "acima1000",
-    "price": 1199.9,
-    "price_formatted": "R$ 1199,90",
+    "price": 1133.92,
+    "price_formatted": "R$ 1133,92",
     "levels": [
       "intermediario",
       "avancado"
@@ -109,7 +109,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-adizero-boston-13-masculino-FBA-7037-006",
-        "price": 1199.9,
+        "price": 1133.92,
         "preco_pix": 1139.9,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -131,8 +131,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 279.99,
-    "price_formatted": "R$ 279,99",
+    "price": 249.99,
+    "price_formatted": "R$ 249,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -170,7 +170,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-response-runner-2-preto%2Bbranco-FBA-83CI-026",
-        "price": 279.99,
+        "price": 249.99,
         "preco_pix": 265.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -189,7 +189,7 @@ var SHOES = [
     "name": "Ultraboost 5",
     "slug": "adidas-ultraboost-5-14f9",
     "sexo": [
-      "feminino"
+      "masculino"
     ],
     "budget": "600a1000",
     "price": 699.99,
@@ -213,10 +213,10 @@ var SHOES = [
       "media",
       "longa"
     ],
-    "photo": "https://m.media-amazon.com/images/I/416hAw4kf6L._AC_SY500_.jpg",
+    "photo": "https://m.media-amazon.com/images/I/412-RoXwVDL._AC_SY675_.jpg",
     "affiliate_links": {
       "oficial": {
-        "url": "https://tidd.ly/40vVjmg",
+        "url": "https://tidd.ly/4uycDoE",
         "price": 699.99,
         "preco_pix": 0,
         "store": "ADIDAS",
@@ -224,39 +224,39 @@ var SHOES = [
         "installments": "10 x R$ 110,00 sem juros"
       },
       "amazon": {
-        "url": "https://www.amazon.com.br/adidas-feminino-Ultraboost-Branco-gl%C3%B3ria/dp/B0CKM9DHXC?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=8USWGGLAE3WP&dib=eyJ2IjoiMSJ9.GXAduUVl-G5xCNzcCbhNaSeB9-lGQ9DhesR1sZ-oj-pxDrrY6VRjXjOrg7lHhWKIiuGsm_yGUqWhyvS4e2TpDbxnLsP6qXCyXz7gkRD3OyVe19Qe13rGRHhYQVcUGERXIA5oYpS7pgya0GHxtNpa-py2k85LXH2B5qnYl3eN4uDyoANW3jMt8ZQUMtWd64fYyj3xfc8GQastx9rL_pJ5GpobS30HkIQiLMzZSct9JU5_As_jlFCSvoyVbXAPSQo6mf8ZpSrjas8_GHcgrGfgpjLpBFynLCLa6nqyQokXEMc.3dFiupYmvgEZ5rXfIC0EvXEvgnBwc7N2Hkpq0otsJqw&dib_tag=se&keywords=ADIDAS%2BUltraboost%2B5&qid=1773443249&refinements=p_n_g-101015233022111%3A121476056011&rnid=121476055011&sprefix=adidas%2Bultraboost%2B5%2Caps%2C205&sr=8-6&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751&th=1&psc=1&linkCode=ll2&tag=tenisideal26-20&linkId=cd3adaaf5b999e803b2367269a6515af&ref_=as_li_ss_tl",
-        "price": 1230.19,
+        "url": "https://www.amazon.com.br/T%C3%AAnis-Adidas-Ultraboost-Azul-Masculino/dp/B0D9PMYBVD?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=9H2EJIV19I5K&dib=eyJ2IjoiMSJ9.2EALlZwG09lGmu0WF9xeUcdyBaSWnEOVv82FXlxEBtN3blNdn9VFgcgOgYyrZcpHgVuVpxjM4kViyuHr6I1xmJlxp1QfZxxCoprQ5ZD0j5O5bjiZaclktHT3gor7mVpL7SKsrKlmzmlH-IMP_Sj_hpwvhs_uMmtSI-Xds1QVY8bwkY83mzkjSiRumJFHqel1mnbJo-5hISobCumF46IkJlP_a2FCv6acn8_RiuttEBtowOnkTgmTnz_UmgTXnUROSqQ7ISTo1MkxwUu5X6Qg1he2gKBfEM3BUs6S00JTgo8.vSZGIOsz455ZUHJp8_rJhz-ncOKTCu2hIWI5AnJ10Rc&dib_tag=se&keywords=ADIDAS%2BUltraboost%2B5&qid=1782501734&sprefix=adidas%2Bultraboost%2B5%2Caps%2C200&sr=8-3&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751&th=1&ascsubtag=srctok-5b3be9d52b578a66&btn_ref=srctok-5b3be9d52b578a66&psc=1&linkCode=ll2&tag=tenisideal26-20&linkId=92ea953024a735125a248512f6c7ac2b&ref_=as_li_ss_tl",
+        "price": 799.0,
         "store": "Amazon",
         "label": "Amazon",
-        "installments": "12x de R$ 102,58 sem juros"
+        "installments": "12x de R$ 66,62 sem juros"
       },
       "netshoes": {
-        "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-ultraboost-5-feminino-FB9-8797-014",
-        "price": 799.99,
-        "preco_pix": 719.99,
+        "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-ultraboost-5-masculino-marinho%2Bbranco-FB9-8787-036",
+        "price": 1470.0,
+        "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
-        "installments": "10x sem juros"
+        "installments": "10x de R$ 83,99 sem juros"
       }
     },
     "tags": [
       "Boost",
-      "Leveza",
+      "Energia",
       "Premium"
     ],
-    "description": "Lightboost 2.0 mais leve e responsivo. Primeknit ajusta como uma meia. Excelente para treinos longos com retorno máximo de energia.",
-    "reason": "Lightboost 2.0 mais leve e responsivo. Primeknit ajusta como uma meia. Excelente para treinos longos com retorno máximo de energia."
+    "description": "Tecnologia Boost devolve energia a cada passada. Queridinho para longas distâncias com conforto máximo.",
+    "reason": "Tecnologia Boost devolve energia a cada passada. Queridinho para longas distâncias com conforto máximo."
   },
   {
     "brand": "ADIDAS",
     "name": "Terrex Agravic Speed 2",
-    "slug": "adidas-terrex-agravic-speed-2-eb26-fem",
+    "slug": "adidas-terrex-agravic-speed-2-eb26-mas",
     "sexo": [
-      "feminino"
+      "masculino"
     ],
-    "budget": "acima1000",
-    "price": 1199.99,
-    "price_formatted": "R$ 1199,99",
+    "budget": "600a1000",
+    "price": 699.99,
+    "price_formatted": "R$ 699,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -279,23 +279,23 @@ var SHOES = [
     "photo": "https://m.media-amazon.com/images/I/61wvkUfpJxL._AC_SY500_.jpg",
     "affiliate_links": {
       "oficial": {
-        "url": "https://tidd.ly/4sa8qG5",
-        "price": 1199.99,
+        "url": "https://tidd.ly/4vARnP9",
+        "price": 699.99,
         "preco_pix": 0,
         "store": "ADIDAS",
         "label": "ADIDAS",
-        "installments": "10 x R$120,00 sem juros"
+        "installments": "7 x R$100,00 sem juros"
       },
       "amazon": {
-        "url": "https://www.amazon.com.br/corrida-feminino-Agravic-central-refletiva/dp/B0G31HYC5Q?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1KIUAO773YZS9&dib=eyJ2IjoiMSJ9.59rIARnwcV3cuFtoXGAYI41r4G_r5M1C1UhllLndgaiHcXBck-m0nn8jc1fdoc0DVB15hUYJXuo9XWNnN7kBtw.A6duMKdwRlWQAw0RznYl1ieTxGUEbRyp4cetJ-7ijRE&dib_tag=se&keywords=terrex%2B%2B%2Bagravic%2B%2B%2Bspeed%2B%2B%2B2&qid=1782502843&refinements=p_n_g-101015233022111%3A121476056011&rnid=121476055011&sprefix=terrex%2Bagravic%2Bspeed%2B2%2Caps%2C393&sr=8-1&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751&th=1&ascsubtag=srctok-679839ab46f88084&btn_ref=srctok-679839ab46f88084&psc=1&linkCode=ll2&tag=tenisideal26-20&linkId=0e47b8bbb33aec0d0e178d5bfbe1464c&ref_=as_li_ss_tl",
-        "price": 2011.08,
+        "url": "https://www.amazon.com.br/Adidas-corrida-masculino-Terrex-Agravic/dp/B0G317NN1Z?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3KK6KJHAIYAR3&dib=eyJ2IjoiMSJ9.3B3adIROwdLzITau-cjy-oWVVM_1OnB_z2SzoiAaEKCYNYylBK4onEu0Wiz62plFPlB2GPwavgvdSrCy3YsyjMNNB9u2BwJfF7vdM_mibzxpuZjE2dQbxU60sq46O-nqVLX60LbkyLjSUFhu09u7OuMOdTAJWhSBJTMRZUInFy-vDg71tBZBHLItR4ZL8Q8Yxs7lPuNvjrmousgK-dC9VGGPfmJw17-B2KHSq_6iq2YPX8IDpBk0uZpiRpq3seChjNkWq6RT5VsyRWTCZAQnlCK199yzHO3hdVarmLwkjks.UDU4XwGLrw76btA_Ea7YcilDvJdzO1p-159wlRcmlz0&dib_tag=se&keywords=Terrex%2BAgravic%2BSpeed%2B2&qid=1773443666&sprefix=terrex%2Bagravic%2Bspeed%2B2%2Caps%2C338&sr=8-1&ufe=app_do%3Aamzn1.fos.95de73c3-5dda-43a7-bd1f-63af03b14751&th=1&psc=1&linkCode=ll2&tag=tenisideal26-20&linkId=2b7044d0c617def60278f56136b20379&ref_=as_li_ss_tl",
+        "price": 2011.53,
         "store": "Amazon",
         "label": "Amazon",
-        "installments": "12x de R$ 167,59 sem juros"
+        "installments": "12x de R$ 167,71 sem juros"
       },
       "netshoes": {
-        "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-terrex-agravic-speed-2-feminino-FBA-83DJ-028",
-        "price": 1199.99,
+        "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-terrex-agravic-speed-2-masculino-FBA-83DI-028",
+        "price": 854.99,
         "preco_pix": 1139.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -318,8 +318,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "300a600",
-    "price": 399.99,
-    "price_formatted": "R$ 399,99",
+    "price": 417.9,
+    "price_formatted": "R$ 417,90",
     "levels": [
       "intermediario",
       "avancado"
@@ -357,7 +357,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-duramo-speed-2-feminino-FBA-3192-026",
-        "price": 399.99,
+        "price": 417.9,
         "preco_pix": 379.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -380,8 +380,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "300a600",
-    "price": 469.9,
-    "price_formatted": "R$ 469,90",
+    "price": 599.99,
+    "price_formatted": "R$ 599,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -419,7 +419,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-adidas-terrex-anylander-feminino-aventura-trail-FBA-85MJ-010",
-        "price": 469.9,
+        "price": 699.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -495,9 +495,9 @@ var SHOES = [
     "sexo": [
       "unissex"
     ],
-    "budget": "acima1000",
-    "price": 1139.9,
-    "price_formatted": "R$ 1139,90",
+    "budget": "600a1000",
+    "price": 999.9,
+    "price_formatted": "R$ 999,90",
     "levels": [
       "intermediario",
       "avancado"
@@ -527,7 +527,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-superblast-2-unissex-SG4-01A9-008",
-        "price": 1139.9,
+        "price": 999.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -550,8 +550,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 719.1,
-    "price_formatted": "R$ 719,10",
+    "price": 726.49,
+    "price_formatted": "R$ 726,49",
     "levels": [
       "iniciante",
       "intermediario",
@@ -582,7 +582,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelcumulus-26-masculino-2FW-1688-132",
-        "price": 719.1,
+        "price": 726.49,
         "preco_pix": 683.14,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -604,8 +604,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 999.9,
-    "price_formatted": "R$ 999,90",
+    "price": 974.9,
+    "price_formatted": "R$ 974,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -636,7 +636,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gel-kayano-32-masculino-preto%2Bverde-SG4-013P-244",
-        "price": 999.9,
+        "price": 974.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -657,9 +657,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "acima1000",
-    "price": 1299.9,
-    "price_formatted": "R$ 1299,90",
+    "budget": "600a1000",
+    "price": 849.9,
+    "price_formatted": "R$ 849,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -690,7 +690,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelnimbus-28-masculino-SG4-01UE-076",
-        "price": 1299.99,
+        "price": 849.9,
         "preco_pix": 1169.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -712,8 +712,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 607.99,
-    "price_formatted": "R$ 607,99",
+    "price": 749.9,
+    "price_formatted": "R$ 749,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -744,7 +744,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelnimbus-27-feminino-rosa%2Blaranja-2FW-3003-930-34",
-        "price": 607.99,
+        "price": 749.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -820,8 +820,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 599.99,
-    "price_formatted": "R$ 599,99",
+    "price": 539.9,
+    "price_formatted": "R$ 539,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -845,7 +845,7 @@ var SHOES = [
     "affiliate_links": {
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-trabuco-terra-3-masculino-SG4-014D-128",
-        "price": 599.99,
+        "price": 539.9,
         "preco_pix": 569.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -867,8 +867,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 497.88,
-    "price_formatted": "R$ 497,88",
+    "price": 449.44,
+    "price_formatted": "R$ 449,44",
     "levels": [
       "iniciante",
       "intermediario",
@@ -899,7 +899,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelpulse-16-se-masculino-preto%2Blaranja-2FW-2948-050",
-        "price": 0,
+        "price": 449.44,
         "preco_pix": 382.41,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -921,9 +921,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "ate300",
-    "price": 249.99,
-    "price_formatted": "R$ 249,99",
+    "budget": "300a600",
+    "price": 395.0,
+    "price_formatted": "R$ 395,00",
     "levels": [
       "iniciante",
       "intermediario",
@@ -954,7 +954,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelventure-11-feminino-bege%2Brosa-SG4-01QZ-230-34",
-        "price": 249.99,
+        "price": 395.0,
         "preco_pix": 237.49,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -977,8 +977,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "ate300",
-    "price": 287.99,
-    "price_formatted": "R$ 287,99",
+    "price": 299.99,
+    "price_formatted": "R$ 299,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -1009,7 +1009,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-gelshinobi-2-feminino-2FW-2904-120",
-        "price": 287.99,
+        "price": 349.9,
         "preco_pix": 273.59,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1032,8 +1032,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 749.9,
-    "price_formatted": "R$ 749,90",
+    "price": 674.91,
+    "price_formatted": "R$ 674,91",
     "levels": [
       "iniciante",
       "intermediario",
@@ -1064,7 +1064,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-novablast-5-feminino-roxo-SG4-01TV-198",
-        "price": 749.9,
+        "price": 674.91,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1394,8 +1394,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "300a600",
-    "price": 549.9,
-    "price_formatted": "R$ 549,90",
+    "price": 474.99,
+    "price_formatted": "R$ 474,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1425,7 +1425,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-float-maxxi-2-pro-feminino-verde%2Bcinza-I6E-6324-430",
-        "price": 769.8,
+        "price": 474.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1446,9 +1446,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "300a600",
-    "price": 319.9,
-    "price_formatted": "R$ 319,90",
+    "budget": "ate300",
+    "price": 290.41,
+    "price_formatted": "R$ 290,41",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1478,7 +1478,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-racer-fastpace-masculino-verde%2Blimao%2Bazul-SFK-0129-643",
-        "price": 339.9,
+        "price": 290.41,
         "preco_pix": 288.91,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1500,9 +1500,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "300a600",
-    "price": 429.99,
-    "price_formatted": "R$ 429,99",
+    "budget": "ate300",
+    "price": 299.99,
+    "price_formatted": "R$ 299,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -1532,7 +1532,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-racer-speedzone-feminino-preto%2Bcinza-I6E-8020-172",
-        "price": 429.99,
+        "price": 299.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1554,8 +1554,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "ate300",
-    "price": 209.99,
-    "price_formatted": "R$ 209,99",
+    "price": 289.9,
+    "price_formatted": "R$ 289,90",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1585,7 +1585,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-recovery-feminino-preto%2Bfosco-D29-6958-120-35",
-        "price": 209.99,
+        "price": 299.15,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1606,9 +1606,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "600a1000",
-    "price": 619.9,
-    "price_formatted": "R$ 619,90",
+    "budget": "300a600",
+    "price": 522.4,
+    "price_formatted": "R$ 522,40",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1638,7 +1638,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-racer-skytrail-feminino-I6E-8018-629",
-        "price": 619.9,
+        "price": 522.4,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1660,9 +1660,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "acima1000",
-    "price": 1099.99,
-    "price_formatted": "R$ 1099,99",
+    "budget": "600a1000",
+    "price": 949.99,
+    "price_formatted": "R$ 949,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -1693,7 +1693,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-hoka-clifton-10-masculino-cinza-AXF-06BJ-010",
-        "price": 1099.99,
+        "price": 949.99,
         "preco_pix": 1044.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1872,9 +1872,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "600a1000",
-    "price": 999.99,
-    "price_formatted": "R$ 999,99",
+    "budget": "acima1000",
+    "price": 1049.9,
+    "price_formatted": "R$ 1049,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -1905,7 +1905,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-hoka-mach-7-feminino-AXF-06CW-014",
-        "price": 999.99,
+        "price": 1049.9,
         "preco_pix": 949.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1967,7 +1967,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-inspire-21-masculino-2FV-1336-128",
-        "price": 649.99,
+        "price": 999.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1989,8 +1989,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 549.99,
-    "price_formatted": "R$ 549,99",
+    "price": 521.99,
+    "price_formatted": "R$ 521,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2029,7 +2029,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-rider-28-preto%2Bbranco-2FV-0569-026",
-        "price": 549.99,
+        "price": 521.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2051,9 +2051,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "600a1000",
-    "price": 799.99,
-    "price_formatted": "R$ 799,99",
+    "budget": "300a600",
+    "price": 584.99,
+    "price_formatted": "R$ 584,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2092,7 +2092,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-sky-9-masculino-SIC-002Q-240",
-        "price": 799.99,
+        "price": 584.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2153,7 +2153,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizunowave-vitality-5-masculino-2FU-8272-040",
-        "price": 299.99,
+        "price": 296.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2270,7 +2270,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-creation-26-2FV-1318-068",
-        "price": 719.99,
+        "price": 749.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2293,8 +2293,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 699.99,
-    "price_formatted": "R$ 699,99",
+    "price": 689.99,
+    "price_formatted": "R$ 689,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -2332,7 +2332,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-neo-zen-2-SIC-00HL-026",
-        "price": 999.99,
+        "price": 689.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2418,8 +2418,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 329.99,
-    "price_formatted": "R$ 329,99",
+    "price": 305.99,
+    "price_formatted": "R$ 305,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2458,7 +2458,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-enigma-2-masculino-2FV-1341-006",
-        "price": 329.99,
+        "price": 305.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2480,9 +2480,9 @@ var SHOES = [
     "sexo": [
       "unissex"
     ],
-    "budget": "acima1000",
-    "price": 1049.99,
-    "price_formatted": "R$ 1049,99",
+    "budget": "600a1000",
+    "price": 944.99,
+    "price_formatted": "R$ 944,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2521,7 +2521,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-unissex-mizuno-wave-prophecy-beta-2-2FU-9184-006",
-        "price": 1299.99,
+        "price": 944.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2598,8 +2598,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 599.99,
-    "price_formatted": "R$ 599,99",
+    "price": 569.99,
+    "price_formatted": "R$ 569,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2638,7 +2638,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-daichi-9-masculino-2FV-1334-342",
-        "price": 599.99,
+        "price": 569.99,
         "preco_pix": 569.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2723,8 +2723,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 899.99,
-    "price_formatted": "R$ 899,99",
+    "price": 749.99,
+    "price_formatted": "R$ 749,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2755,7 +2755,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-fresh-foam-x-1080-v14-feminino-preto%2Bbege-39V-0508-298",
-        "price": 989.79,
+        "price": 749.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2777,8 +2777,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "600a1000",
-    "price": 711.55,
-    "price_formatted": "R$ 711,55",
+    "price": 739.9,
+    "price_formatted": "R$ 739,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2809,7 +2809,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-unissex-530-39V-24KN-702",
-        "price": 711.55,
+        "price": 739.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2832,8 +2832,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 839.9,
-    "price_formatted": "R$ 839,90",
+    "price": 749.99,
+    "price_formatted": "R$ 749,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2864,7 +2864,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-fresh-foam-x-1080-v14-masculino-39V-0509-138",
-        "price": 989.79,
+        "price": 749.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2934,8 +2934,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "acima1000",
-    "price": 1983.47,
-    "price_formatted": "R$ 1983,47",
+    "price": 1614.99,
+    "price_formatted": "R$ 1614,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -2965,7 +2965,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-fuelcell-supercomp-elite-v5-feminino-39V-24V4-223",
-        "price": 2299.99,
+        "price": 1614.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2989,8 +2989,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 899.99,
-    "price_formatted": "R$ 899,99",
+    "price": 759.9,
+    "price_formatted": "R$ 759,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -3021,7 +3021,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-fresh-foam-x-hierro-v9-masculino-verde%2Bclaro-39V-1384-390-41",
-        "price": 899.99,
+        "price": 759.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3045,8 +3045,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 989.88,
-    "price_formatted": "R$ 989,88",
+    "price": 699.99,
+    "price_formatted": "R$ 699,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -3076,7 +3076,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-new-balance-fuelcell-rebel-v5-feminino-39V-24AK-018",
-        "price": 1099.99,
+        "price": 699.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3260,8 +3260,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "ate300",
-    "price": 299.99,
-    "price_formatted": "R$ 299,99",
+    "price": 299.98,
+    "price_formatted": "R$ 299,98",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3299,7 +3299,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-nike-revolution-8-feminino-SGL-0026-026",
-        "price": 315.77,
+        "price": 299.98,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3360,7 +3360,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-nike-winflo-12-masculino-SGL-056O-026",
-        "price": 699.99,
+        "price": 664.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3980,9 +3980,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "300a600",
-    "price": 332.91,
-    "price_formatted": "R$ 332,91",
+    "budget": "ate300",
+    "price": 289.65,
+    "price_formatted": "R$ 289,65",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4020,7 +4020,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-pride-4-feminino-SE7-0055-D34",
-        "price": 332.91,
+        "price": 289.65,
         "preco_pix": 299.62,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4081,7 +4081,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-challenger-5-masculino-branco%2Bvermelho-2I2-9103-024",
-        "price": 274.9,
+        "price": 329.9,
         "preco_pix": 233.66,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4142,7 +4142,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-orbita-masculino-preto-2I3-0670-006",
-        "price": 149.99,
+        "price": 215.46,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4164,8 +4164,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 499.99,
-    "price_formatted": "R$ 499,99",
+    "price": 499.9,
+    "price_formatted": "R$ 499,90",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4196,7 +4196,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-5-SE7-0803-784",
-        "price": 599.99,
+        "price": 499.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4219,8 +4219,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 181.95,
-    "price_formatted": "R$ 181,95",
+    "price": 161.1,
+    "price_formatted": "R$ 161,10",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4258,7 +4258,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-marte-masculino-2I2-6761-006",
-        "price": 199.99,
+        "price": 161.1,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4281,8 +4281,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 229.9,
-    "price_formatted": "R$ 229,90",
+    "price": 189.9,
+    "price_formatted": "R$ 189,90",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4320,7 +4320,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-rua-masculino-2I2-7320-192",
-        "price": 234.9,
+        "price": 189.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4406,8 +4406,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 599.9,
-    "price_formatted": "R$ 599,90",
+    "price": 404.99,
+    "price_formatted": "R$ 404,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -4446,7 +4446,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-trilha-3-SE7-0805-244",
-        "price": 599.99,
+        "price": 404.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4902,7 +4902,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-skechers-go-run-consistent-2-masculino-preto%2Bbranco-EUZ-9408-026",
-        "price": 399.99,
+        "price": 356.91,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4955,7 +4955,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-de-corrida-under-armour-charged-skyline-4-feminino-R5M-29UG-018",
-        "price": 309.99,
+        "price": 329.99,
         "preco_pix": 294.49,
         "store": "Netshoes",
         "label": "Netshoes",
