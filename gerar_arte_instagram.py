@@ -116,15 +116,15 @@ HTML_GRID = CSS + """<div class="canvas" style="background:radial-gradient(80% 6
 
 HTML_AMZ = CSS + """<div class="canvas" style="background:radial-gradient(80% 60% at 50% 42%,#2c2d37 0%,#17171d 55%,#0a0a0e 100%);text-align:center;">
 <div style="position:absolute;top:46px;width:100%;font-family:'Bebas';font-size:42px;letter-spacing:3px;"><span class="wh">TÊNIS</span><span class="gn">IDEAL</span></div>
-<div style="position:absolute;top:104px;width:100%;font-family:'Bebas';font-size:80px;color:#fff;letter-spacing:2px;line-height:.9;">OFERTAS <span class="gn">AMAZON</span></div>
-<div style="position:absolute;top:194px;width:100%;font-family:'Mont';font-weight:600;font-size:25px;color:#C8FF00;letter-spacing:1px;">Frete Prime 📦 · toque no link da bio pra ir direto</div>
+<div style="position:absolute;top:104px;width:100%;font-family:'Bebas';font-size:80px;color:#fff;letter-spacing:2px;line-height:.9;">SELEÇÃO <span class="gn">AMAZON</span></div>
+<div style="position:absolute;top:194px;width:100%;font-family:'Mont';font-weight:600;font-size:25px;color:#C8FF00;letter-spacing:1px;">Preços conferidos em @@DATA@@ · link na bio</div>
 <div style="position:absolute;top:258px;left:54px;width:972px;height:680px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:6px;">@@CELLS@@</div>
 <div style="position:absolute;bottom:40px;width:100%;"><div style="font-family:'Bebas';font-size:30px;letter-spacing:2px;color:#fff;">@TENISIDEAL<span class="gn">_BR</span></div>
  <div style="font-family:'Mont';font-size:18px;color:#9a9ca7;margin-top:2px;letter-spacing:1px;">tenisideal.com.br</div></div>
 </div>"""
 
 CELL = """<div style="position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;">
-<div style="position:absolute;top:6px;left:78px;width:46px;height:46px;border-radius:50%;background:#C8FF00;color:#14141b;font-family:'Bebas';font-size:34px;line-height:50px;">@@N@@</div>
+<div style="position:absolute;z-index:2;top:6px;left:78px;width:46px;height:46px;border-radius:50%;background:#C8FF00;color:#14141b;font-family:'Bebas';font-size:34px;line-height:50px;">@@N@@</div>
 <div style="height:150px;display:flex;align-items:center;justify-content:center;"><img src="grid/shoe@@I@@.png" style="max-width:84%;max-height:150px;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(0,0,0,.5));"></div>
 <div style="font-family:'Bebas';font-size:30px;color:#fff;letter-spacing:1px;line-height:.95;margin-top:8px;"><span class="gn">@@BRAND@@</span> @@MODEL@@</div>
 <div style="font-family:'Mont';font-weight:700;font-size:19px;color:#b8bac4;margin-top:3px;">@@PRICE@@</div></div>"""
@@ -376,55 +376,88 @@ def link_amazon(s):
     return None
 
 
-def build_amazon(shoes, wd):
-    """Post 'OFERTAS AMAZON': grid de 6 tênis que têm link real de afiliada da Amazon.
+def comparar_amazon(s, a):
+    """Compara o preço da Amazon com as outras lojas do catálogo.
 
-    Concentra os cliques na Amazon (meta: destravar a PA-API). Rotaciona a seleção
-    a cada dia e prioriza variedade de marcas. Rode com FORMATO_ARTE=amazon.
+    Retorna "menor" (Amazon é a mais barata entre as lojas comparadas, com folga
+    de R$ 1), "unica" (só temos a Amazon, sem comparação) ou "perde" (outra loja
+    vende por menos, inclusive no Pix) — esses ficam FORA do post.
     """
-    cand = []
+    pa = a.get("price") or 0
+    if not pa:
+        return "perde"
+    outros = [x for k, v in (s.get("affiliate_links") or {}).items() if k != "amazon"
+              for x in (v.get("price"), v.get("preco_pix")) if x]
+    if not outros:
+        return "unica"
+    return "menor" if pa <= min(outros) + 1 else "perde"
+
+
+def build_amazon(shoes, wd):
+    """Post 'SELEÇÃO AMAZON': grid de 6 tênis com link real de afiliada da Amazon.
+
+    Só entra tênis cujo preço na Amazon NÃO perde para outra loja do catálogo
+    (senão o seguidor compara e acha mais barato em outro lugar). Os que são
+    comprovadamente o menor preço vêm primeiro e ganham o selo "MENOR PREÇO".
+    Rotaciona a seleção a cada dia e prioriza variedade de marcas.
+    Rode com FORMATO_ARTE=amazon.
+    """
+    menor, unica = [], []
     for s in shoes:
         a = link_amazon(s)
-        if a and "amazon" in (s.get("photo") or "").lower():
-            cand.append((s, a))
-    if len(cand) < 6:
-        return None
-    # prioriza 1 por marca pra dar variedade; completa com o resto se faltar
-    seen, prem = set(), []
-    for s, a in cand:
-        if s["brand"] not in seen:
-            prem.append((s, a)); seen.add(s["brand"])
-    if len(prem) < 6:
-        prem = cand
-    os.makedirs(os.path.join(wd, "grid"), exist_ok=True)
-    dia = datetime.date.today().timetuple().tm_yday
-    chosen = []
-    for k in range(len(prem)):
-        s, a = prem[(dia + k) % len(prem)]
-        if any(cs is s for cs, _ in chosen):
+        if not a or "amazon" not in (s.get("photo") or "").lower():
             continue
-        if baixar_recortar(s["photo"], os.path.join(wd, "grid", f"shoe{len(chosen)}.png")):
-            chosen.append((s, a))
-        if len(chosen) == 6:
-            break
+        st = comparar_amazon(s, a)
+        if st == "menor":
+            menor.append((s, a))
+        elif st == "unica":
+            unica.append((s, a))
+    if len(menor) + len(unica) < 6:
+        return None
+
+    def variado(lst):
+        # 1 por marca primeiro, depois o resto; rotação diária
+        dia = datetime.date.today().timetuple().tm_yday
+        lst = lst[dia % len(lst):] + lst[:dia % len(lst)] if lst else lst
+        seen, a1, a2 = set(), [], []
+        for item in lst:
+            (a2 if item[0]["brand"] in seen else a1).append(item)
+            seen.add(item[0]["brand"])
+        return a1 + a2
+
+    fila = variado(menor) + variado(unica)
+    os.makedirs(os.path.join(wd, "grid"), exist_ok=True)
+    chosen, marcas = [], set()
+    for passada in (1, 2):   # 1ª passada: marcas inéditas; 2ª: completa
+        for s, a in fila:
+            if len(chosen) == 6:
+                break
+            if any(cs is s for cs, _ in chosen) or (passada == 1 and s["brand"] in marcas):
+                continue
+            if baixar_recortar(s["photo"], os.path.join(wd, "grid", f"shoe{len(chosen)}.png")):
+                chosen.append((s, a)); marcas.add(s["brand"])
     if len(chosen) < 6:
         return None
+    hoje = datetime.date.today().strftime("%d/%m")
     cells, linhas = "", []
     for i, (s, a) in enumerate(chosen):
-        preco = a.get("price") or s.get("price")
+        preco = fmt_preco(a.get("price"))
+        selo = comparar_amazon(s, a) == "menor"
+        rotulo = preco + (' · <span class="gn">MENOR PREÇO</span>' if selo else "")
         cells += (CELL.replace("@@N@@", str(i + 1)).replace("@@I@@", str(i))
                   .replace("@@BRAND@@", s["brand"].upper()).replace("@@MODEL@@", s["name"].upper())
-                  .replace("@@PRICE@@", fmt_preco(preco)))
-        linhas.append(f"{i + 1}. {s['brand']} {s['name']} — {fmt_preco(preco)}")
-    png = render(wd, HTML_AMZ.replace("@@CELLS@@", cells), "arte_amazon.png")
+                  .replace("@@PRICE@@", rotulo))
+        linhas.append(f"{i + 1}. {s['brand']} {s['name']} — {preco}" + (" ✅ menor preço" if selo else ""))
+    png = render(wd, HTML_AMZ.replace("@@DATA@@", hoje).replace("@@CELLS@@", cells), "arte_amazon.png")
     if not png:
         return None
-    leg = ("🛒 OFERTAS AMAZON DA SEMANA 👟\n\n"
-           "Separamos tênis de corrida com ótimo preço na Amazon (e quem é Prime "
-           "ainda tem frete grátis 📦):\n\n" + "\n".join(linhas) +
-           "\n\n🔎 Faça o quiz e vá direto pra melhor oferta — link na bio 👉 tenisideal.com.br\n\n"
-           "📲 Siga @tenisideal_br pra não perder as ofertas!\n\n" + hashtags("amazon", "ofertas", "promocao"))
-    return png, leg, "Ofertas Amazon"
+    leg = ("🛒 SELEÇÃO AMAZON 👟\n\n"
+           "Tênis de corrida pra comprar com segurança na Amazon. "
+           "✅ = o menor preço entre as lojas que a gente compara.\n\n" + "\n".join(linhas) +
+           f"\n\n💡 Preços conferidos em {hoje}. Na Amazon eles mudam rápido, então confira na hora da compra.\n\n"
+           "🔎 Faça o quiz e descubra qual combina com você — link na bio 👉 tenisideal.com.br\n\n"
+           "📲 Siga @tenisideal_br pra não perder as próximas seleções!\n\n" + hashtags("amazon", "achados"))
+    return png, leg, "Seleção Amazon"
 
 
 def build_comparativo(shoes, wd):
