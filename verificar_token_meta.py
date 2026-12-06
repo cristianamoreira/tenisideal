@@ -76,7 +76,19 @@ def _alertar(msg):
 
 
 def processar(token):
-    """Renova e salva. Retorna (ok, mensagem). Não lança exceção."""
+    """Renova e salva. Retorna (ok, mensagem). Não lança exceção.
+
+    Token de usuário do sistema (EAA..., login unificado) não expira e não
+    tem renovação: só confere se continua válido.
+    """
+    if meta_api.token_de_sistema(token):
+        try:
+            meta_api.validar_token_sistema(token)
+            return True, "Token de usuário do sistema (não expira): válido, nada a renovar."
+        except Exception as e:
+            return False, (f"O token do Instagram parou de funcionar ({e}). Provável "
+                           "revogação no app ou no portfólio. Gere um token novo no app "
+                           "Tenis Ideal Publisher e atualize o secret META_ACCESS_TOKEN.")
     try:
         novo, expires_in = meta_api.renovar_token(token)
     except Exception as e:

@@ -88,3 +88,39 @@ def test_renovar_token_sem_access_token_erro(monkeypatch):
 
 def test_graph_padrao_e_instagram():
     assert meta_api.GRAPH.startswith("https://graph.instagram.com/")
+
+
+def test_token_sistema_valido_nao_renova(monkeypatch):
+    monkeypatch.setattr(meta_api, "validar_token_sistema", lambda t: "123")
+    monkeypatch.setattr(meta_api, "renovar_token", lambda t: (_ for _ in ()).throw(AssertionError("não deveria renovar")))
+    ok, msg = vt.processar("EAAxyz")
+    assert ok is True and "não expira" in msg
+
+
+def test_token_sistema_invalido_alerta(monkeypatch):
+    def falha(t):
+        raise meta_api.MetaApiErro("HTTP 400: Error validating access token")
+    monkeypatch.setattr(meta_api, "validar_token_sistema", falha)
+    ok, msg = vt.processar("EAAxyz")
+    assert ok is False and "META_ACCESS_TOKEN" in msg
+
+
+def test_host_por_tipo_de_token(monkeypatch):
+    monkeypatch.delenv("META_GRAPH_URL", raising=False)
+    assert meta_api._graph("EAAabc").startswith("https://graph.facebook.com/")
+    assert meta_api._graph("IGabc").startswith("https://graph.instagram.com/")
+
+
+def test_publicacao_com_token_sistema_usa_graph_facebook(monkeypatch):
+    monkeypatch.delenv("META_GRAPH_URL", raising=False)
+    urls = []
+    def fake_http(url, params=None, metodo="POST"):
+        urls.append(url)
+        return {"id": "C1", "status_code": "FINISHED"}
+    monkeypatch.setattr(meta_api, "_http", fake_http)
+    meta_api.publicar_imagem("17841", "EAAtok", "https://x/y.png", "oi")
+    assert urls and all(u.startswith("https://graph.facebook.com/v24.0/") for u in urls)
+
+
+def test_erro_nao_vaza_token():
+    assert "SEGREDO" not in meta_api._sem_token("Malformed access token SEGREDO", {"access_token": "SEGREDO"})

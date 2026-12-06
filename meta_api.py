@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Cliente mínimo da Instagram API com login do Instagram (Meta) para publicação.
+"""Cliente mínimo da Instagram API (Meta) para publicação.
 
-Usa graph.instagram.com: o token vem do login direto do @tenisideal_br e NÃO
-depende de Página do Facebook vinculada. O token de longa duração vale 60 dias
-e é renovado por renovar_token() (workflow quinzenal verificar-token-meta.yml).
+Aceita os dois tipos de token, escolhendo o host pelo formato:
+- Token de USUÁRIO DO SISTEMA (começa com "EAA"), gerado pelo login unificado
+  (Login do Facebook para Empresas) do app de um portfólio: usa
+  graph.facebook.com e NÃO expira. É o token em uso desde 12/2026.
+- Token do login do Instagram (graph.instagram.com): vale 60 dias e é renovado
+  por renovar_token() (workflow quinzenal verificar-token-meta.yml).
+META_GRAPH_URL, se definido, força o host.
 
 Fluxo da API (v24.0): criar container de mídia -> aguardar processamento
 (status_code FINISHED) -> media_publish. Carrossel: containers filhos
@@ -19,6 +23,7 @@ import urllib.parse
 import urllib.request
 
 GRAPH = os.environ.get("META_GRAPH_URL", "https://graph.instagram.com/v24.0")
+GRAPH_FACEBOOK = "https://graph.facebook.com/v24.0"
 REFRESH_URL = "https://graph.instagram.com/refresh_access_token"
 TENTATIVAS_STATUS = 30   # x 10s = até 5 min de processamento (Reels demoram)
 INTERVALO_STATUS = 10
@@ -26,6 +31,23 @@ INTERVALO_STATUS = 10
 
 class MetaApiErro(Exception):
     pass
+
+
+def token_de_sistema(token):
+    """Token de usuário do sistema (login unificado): começa com EAA, não expira."""
+    return (token or "").startswith("EAA")
+
+
+def _graph(token):
+    if os.environ.get("META_GRAPH_URL"):
+        return os.environ["META_GRAPH_URL"]
+    return GRAPH_FACEBOOK if token_de_sistema(token) else GRAPH
+
+
+def _sem_token(texto, params):
+    """Tira o token de mensagens de erro (a Meta às vezes ecoa o token)."""
+    tok = (params or {}).get("access_token")
+    return texto.replace(tok, "<token>") if tok else texto
 
 
 def _http(url, params=None, metodo="POST"):
@@ -38,15 +60,15 @@ def _http(url, params=None, metodo="POST"):
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
     except urllib.error.HTTPError as e:
-        corpo = e.read().decode("utf-8", "replace")[:400]
+        corpo = _sem_token(e.read().decode("utf-8", "replace"), params)[:400]
         raise MetaApiErro(f"HTTP {e.code}: {corpo}") from e
     except Exception as e:
-        raise MetaApiErro(f"falha de rede: {e}") from e
+        raise MetaApiErro(_sem_token(f"falha de rede: {e}", params)) from e
 
 
 def _criar_container(ig_user_id, token, params):
     params = dict(params, access_token=token)
-    d = _http(f"{GRAPH}/{ig_user_id}/media", params)
+    d = _http(f"{_graph(token)}/{ig_user_id}/media", params)
     cid = d.get("id")
     if not cid:
         raise MetaApiErro(f"container sem id: {d}")
@@ -56,7 +78,7 @@ def _criar_container(ig_user_id, token, params):
 def _aguardar(container_id, token):
     """Espera o container ficar FINISHED (Reels/imagens processam async)."""
     for _ in range(TENTATIVAS_STATUS):
-        d = _http(f"{GRAPH}/{container_id}", {"fields": "status_code",
+        d = _http(f"{_graph(token)}/{container_id}", {"fields": "status_code",
                                               "access_token": token}, metodo="GET")
         status = d.get("status_code")
         if status == "FINISHED":
@@ -68,7 +90,7 @@ def _aguardar(container_id, token):
 
 
 def _publicar(ig_user_id, token, container_id):
-    d = _http(f"{GRAPH}/{ig_user_id}/media_publish",
+    d = _http(f"{_graph(token)}/{ig_user_id}/media_publish",
               {"creation_id": container_id, "access_token": token})
     pid = d.get("id")
     if not pid:
@@ -116,3 +138,12 @@ def renovar_token(token):
     if not novo:
         raise MetaApiErro("renovação sem access_token na resposta")
     return novo, int(d.get("expires_in") or 0)
+
+
+def validar_token_sistema(token):
+    """Confere se o token de usuário do sistema ainda vale. Retorna o id."""
+    d = _http(f"{GRAPH_FACEBOOK}/me", {"fields": "id", "access_token": token},
+              metodo="GET")
+    if not d.get("id"):
+        raise MetaApiErro("token sem id na resposta")
+    return d["id"]
