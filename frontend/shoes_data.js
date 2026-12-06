@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "05/12/2026";
+var SHOES_UPDATED_AT = "06/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -1447,8 +1447,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 290.41,
-    "price_formatted": "R$ 290,41",
+    "price": 299.15,
+    "price_formatted": "R$ 299,15",
     "levels": [
       "iniciante",
       "intermediario"
@@ -1478,7 +1478,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-fila-racer-fastpace-masculino-verde%2Blimao%2Bazul-SFK-0129-643",
-        "price": 290.41,
+        "price": 299.15,
         "preco_pix": 288.91,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3224,7 +3224,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vag1pL",
-        "price": 379.99,
+        "price": 427.49,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -4406,8 +4406,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 404.99,
-    "price_formatted": "R$ 404,99",
+    "price": 419.99,
+    "price_formatted": "R$ 419,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -4446,7 +4446,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-trilha-3-SE7-0805-244",
-        "price": 404.99,
+        "price": 419.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
