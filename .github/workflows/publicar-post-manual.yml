@@ -1,0 +1,50 @@
+name: Publicar post (manual)
+
+# Publica no Instagram um carrossel/imagem já hospedado em posts/<pasta>/.
+# A pasta precisa ter slide-*.jpg (ou slide-*.png) e legenda.txt, já commitados
+# em main (o site serve as imagens e a API do Instagram baixa de lá).
+# Uso: aba Actions -> "Publicar post (manual)" -> Run workflow -> informar a pasta.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pasta:
+        description: 'Pasta dentro de posts/ (ex.: 2026-12-06-quiz-marcas)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Publicar no Instagram
+        env:
+          PASTA: posts/${{ github.event.inputs.pasta }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import glob, os, sys
+          import publicar_redes
+          pasta = os.environ["PASTA"]
+          arqs = sorted(glob.glob(f"{pasta}/slide-*.jpg") + glob.glob(f"{pasta}/slide-*.png"))
+          if not arqs or not os.path.exists(f"{pasta}/legenda.txt"):
+              sys.exit(f"Pasta {pasta} sem slides ou sem legenda.txt")
+          legenda = open(f"{pasta}/legenda.txt", encoding="utf-8").read().strip()
+          tipo = "carrossel" if len(arqs) > 1 else "arte"
+          print(f"Publicando {tipo}: {len(arqs)} imagem(ns), legenda {len(legenda)} chars")
+          r = publicar_redes.publicar({"tipo": tipo, "arquivos": arqs, "legenda": legenda},
+                                      publicar_redes.carregar_cfg())
+          print(f"Resultado: {r}")
+          if not r.get("instagram") or str(r["instagram"]).startswith(("FALHOU", "SIMULADO")):
+              sys.exit(1)
+          PY
