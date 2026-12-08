@@ -3318,9 +3318,9 @@
     "sexo": [
       "masculino"
     ],
-    "budget": "600a1000",
-    "price": 664.99,
-    "price_formatted": "R$ 664,99",
+    "budget": "300a600",
+    "price": 499.99,
+    "price_formatted": "R$ 499,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3343,7 +3343,7 @@
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4g5JiwV",
-        "price": 664.99,
+        "price": 499.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3433,9 +3433,9 @@
     "sexo": [
       "masculino"
     ],
-    "budget": "300a600",
-    "price": 359.99,
-    "price_formatted": "R$ 359,99",
+    "budget": "ate300",
+    "price": 299.99,
+    "price_formatted": "R$ 299,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3458,7 +3458,7 @@
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 359.99,
+        "price": 299.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
