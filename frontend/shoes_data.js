@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "06/12/2026";
+var SHOES_UPDATED_AT = "07/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -820,8 +820,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 539.9,
-    "price_formatted": "R$ 539,90",
+    "price": 569.9,
+    "price_formatted": "R$ 569,90",
     "levels": [
       "iniciante",
       "intermediario",
@@ -845,7 +845,7 @@ var SHOES = [
     "affiliate_links": {
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-asics-trabuco-terra-3-masculino-SG4-014D-128",
-        "price": 539.9,
+        "price": 569.9,
         "preco_pix": 569.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -1661,8 +1661,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 949.99,
-    "price_formatted": "R$ 949,99",
+    "price": 999.99,
+    "price_formatted": "R$ 999,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -1693,7 +1693,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-hoka-clifton-10-masculino-cinza-AXF-06BJ-010",
-        "price": 949.99,
+        "price": 999.99,
         "preco_pix": 1044.99,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2230,8 +2230,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 719.99,
-    "price_formatted": "R$ 719,99",
+    "price": 674.99,
+    "price_formatted": "R$ 674,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2270,7 +2270,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-wave-creation-26-2FV-1318-068",
-        "price": 749.99,
+        "price": 674.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -2293,8 +2293,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 689.99,
-    "price_formatted": "R$ 689,99",
+    "price": 629.99,
+    "price_formatted": "R$ 629,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -2332,7 +2332,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-mizuno-neo-zen-2-SIC-00HL-026",
-        "price": 689.99,
+        "price": 629.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -3260,8 +3260,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "ate300",
-    "price": 299.98,
-    "price_formatted": "R$ 299,98",
+    "price": 295.77,
+    "price_formatted": "R$ 295,77",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3299,7 +3299,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-nike-revolution-8-feminino-SGL-0026-026",
-        "price": 299.98,
+        "price": 295.77,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4164,8 +4164,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 499.9,
-    "price_formatted": "R$ 499,90",
+    "price": 485.99,
+    "price_formatted": "R$ 485,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4196,7 +4196,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-5-SE7-0803-784",
-        "price": 499.9,
+        "price": 485.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4219,8 +4219,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 161.1,
-    "price_formatted": "R$ 161,10",
+    "price": 170.9,
+    "price_formatted": "R$ 170,90",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4258,7 +4258,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-marte-masculino-2I2-6761-006",
-        "price": 161.1,
+        "price": 170.9,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4406,8 +4406,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 419.99,
-    "price_formatted": "R$ 419,99",
+    "price": 404.99,
+    "price_formatted": "R$ 404,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -4446,7 +4446,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-olympikus-corre-trilha-3-SE7-0805-244",
-        "price": 419.99,
+        "price": 404.99,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
@@ -4902,7 +4902,7 @@ var SHOES = [
       },
       "netshoes": {
         "url": "https://click.linksynergy.com/deeplink?id=NyH7xPegftk&mid=43984&murl=https%3A%2F%2Fwww.netshoes.com.br%2Fp%2Ftenis-skechers-go-run-consistent-2-masculino-preto%2Bbranco-EUZ-9408-026",
-        "price": 419.9,
+        "price": 356.91,
         "preco_pix": 0,
         "store": "Netshoes",
         "label": "Netshoes",
