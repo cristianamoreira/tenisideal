@@ -93,7 +93,6 @@
     window.shoesLoadError = false;
 
     document.addEventListener("DOMContentLoaded", () => {
-      initSocialProof();
       initMetricsTracking();
     });
 
@@ -2620,23 +2619,11 @@
         ⚡ COMEÇAR QUIZ
       </button>
 
-      <!-- SOCIAL PROOF -->
-      <div style="margin-bottom: 24px;">
-        <div style="color: var(--yellow); font-size: 16px; margin-bottom: 8px;">★★★★★ 4.9/5</div>
-        <div style="font-size: 13px; color: var(--gray);">567 corredores satisfeitos</div>
-      </div>
-
-      <!-- FOMO WIDGET -->
-      <div id="socialProofWidget" style="width: 100%; max-width: 400px; padding: 20px; background: rgba(200,255,0,0.05); border: 1px solid rgba(200,255,0,0.2); border-radius: 8px;">
-        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px; justify-content: center;">
-          <span style="font-size: 18px;">🟢</span>
-          <span style="font-size: 14px; font-weight: 600; color: var(--white);">
-            <span id="peopleNow">3</span> pessoas respondendo agora
-          </span>
-        </div>
-        <div style="font-size: 12px; color: var(--yellow); font-weight: 600; text-align: center;">
-          ⚡ Apenas <span id="slotsLeft">12</span> vagas disponíveis hoje
-        </div>
+      <!-- O QUE O QUIZ ENTREGA (informações verdadeiras, sem prova social inventada) -->
+      <div style="font-size: 13px; color: var(--gray); line-height: 1.9;">
+        <div><span style="color: var(--yellow);">✓</span> Grátis e sem cadastro</div>
+        <div><span style="color: var(--yellow);">✓</span> Considera pisada, terreno, distância, nível e orçamento</div>
+        <div><span style="color: var(--yellow);">✓</span> Compara preços da Amazon, Netshoes e lojas oficiais</div>
       </div>
     </div>
   </section>
@@ -3675,7 +3662,7 @@
             : '';
 
           var popularBadge = (sh.popular === 'sim' || sh.popular === true || sh.is_best_seller)
-            ? '<div style="display:inline-flex;align-items:center;gap:5px;background:rgba(200,255,0,.1);border:1px solid rgba(200,255,0,.3);color:var(--yellow);font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px;">🏆 Recomendado para ' + (847 - (i * 23)) + ' corredores este mês</div>'
+            ? '<div style="display:inline-flex;align-items:center;gap:5px;background:rgba(200,255,0,.1);border:1px solid rgba(200,255,0,.3);color:var(--yellow);font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px;">🏆 Entre os mais vendidos</div>'
             : '';
 
           // Acrescenta um SubID (origem) ao link de saída, por rede de afiliado.
