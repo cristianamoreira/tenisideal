@@ -2668,6 +2668,46 @@
       </div>
       <div class="sgrid" id="shoesGrid"></div>
 
+      <!-- COMPLEMENTOS DO CORREDOR (links de busca Amazon com tag de afiliado) -->
+      <div class="extras-box" style="margin:28px 0 8px;padding:20px 18px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(255,255,255,.03);">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.02em;color:#fff;margin-bottom:4px;">Para começar com o pé direito</div>
+        <p style="color:var(--gray);font-size:13px;margin:0 0 14px;line-height:1.5;">O tênis é o principal, mas estes itens baratos fazem diferença no conforto do treino.</p>
+        <div style="display:grid;gap:10px;">
+          <a class="extra-item" data-extra="meia" target="_blank" rel="noopener sponsored"
+            href="https://www.amazon.com.br/s?k=meia+de+corrida+sem+costura&tag=tenisideal26-20"
+            style="display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.05);text-decoration:none;color:#fff;">
+            <span style="font-size:24px;">🧦</span>
+            <span style="flex:1;"><strong style="display:block;font-size:15px;">Meia de corrida</strong><span style="color:var(--gray);font-size:12.5px;">Tecido técnico reduz o atrito e ajuda a evitar bolhas</span></span>
+            <span style="color:var(--yellow);font-size:13px;white-space:nowrap;">Ver opções →</span>
+          </a>
+          <a class="extra-item" data-extra="pochete" target="_blank" rel="noopener sponsored"
+            href="https://www.amazon.com.br/s?k=cinto+de+corrida+porta+celular&tag=tenisideal26-20"
+            style="display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.05);text-decoration:none;color:#fff;">
+            <span style="font-size:24px;">📱</span>
+            <span style="flex:1;"><strong style="display:block;font-size:15px;">Cinto porta-celular</strong><span style="color:var(--gray);font-size:12.5px;">Celular e chave presos, sem balançar no bolso</span></span>
+            <span style="color:var(--yellow);font-size:13px;white-space:nowrap;">Ver opções →</span>
+          </a>
+          <a class="extra-item" data-extra="garrafa" target="_blank" rel="noopener sponsored"
+            href="https://www.amazon.com.br/s?k=garrafa+de+mao+para+corrida&tag=tenisideal26-20"
+            style="display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.05);text-decoration:none;color:#fff;">
+            <span style="font-size:24px;">💧</span>
+            <span style="flex:1;"><strong style="display:block;font-size:15px;">Garrafa de mão</strong><span style="color:var(--gray);font-size:12.5px;">Para treinos longos ou dias quentes</span></span>
+            <span style="color:var(--yellow);font-size:13px;white-space:nowrap;">Ver opções →</span>
+          </a>
+        </div>
+      </div>
+      <script>
+        document.querySelectorAll('.extra-item').forEach(function (a) {
+          a.addEventListener('click', function () {
+            try {
+              window.hasClickedAffiliate = true;
+              if (typeof gtag_report_conversion !== 'undefined') gtag_report_conversion(a.href);
+              if (typeof gtag !== 'undefined') gtag('event', 'click_afiliado', { shoe_name: 'acessorio_' + a.dataset.extra, loja: 'amazon', value: 0, currency: 'BRL' });
+            } catch (e) {}
+          });
+        });
+      </script>
+
       <a href="https://whatsapp.com/channel/0029Vb8ovcH7z4kaBOZKPz3d" target="_blank" rel="noopener"
         onclick="if(typeof gtag!=='undefined')gtag('event','whatsapp_click',{location:'resultados'});if(typeof fbq!=='undefined')fbq('track','Lead');"
         style="display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:.02em;padding:16px 20px;border-radius:8px;text-decoration:none;font-weight:700;margin:24px 0 6px;transition:background .2s;"
