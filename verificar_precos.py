@@ -133,6 +133,11 @@ def main():
     items = []
     for s in shoes:
         for k, v in s.get("affiliate_links", {}).items():
+            # Amazon fica de fora: abrir link com a nossa tag conta como CLIQUE de afiliado
+            # (inflava ~85 cliques falsos por dia no painel e é tráfego automatizado,
+            # proibido pelo contrato de Associados). O preço da Amazon nem era lido.
+            if "amazon." in v.get("url", "") or "amzn." in v.get("url", ""):
+                continue
             if v.get("url") and v.get("price"):
                 items.append((s["brand"], s["name"], k, v["url"], v["price"]))
 
