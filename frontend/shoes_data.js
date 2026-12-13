@@ -2114,8 +2114,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 289.99,
-    "price_formatted": "R$ 289,99",
+    "price": 269.99,
+    "price_formatted": "R$ 269,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -2138,7 +2138,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xRMDpP",
-        "price": 329.99,
+        "price": 269.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -2229,9 +2229,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "600a1000",
-    "price": 674.99,
-    "price_formatted": "R$ 674,99",
+    "budget": "300a600",
+    "price": 539.99,
+    "price_formatted": "R$ 539,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2255,7 +2255,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/3SuGrnC",
-        "price": 749.99,
+        "price": 539.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -5025,8 +5025,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 599.99,
-    "price_formatted": "R$ 599,99",
+    "price": 529.99,
+    "price_formatted": "R$ 529,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -5049,7 +5049,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=45459765521&a=2800712&m=17698",
-        "price": 599.99,
+        "price": 529.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
@@ -5118,8 +5118,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 399.99,
-    "price_formatted": "R$ 399,99",
+    "price": 359.99,
+    "price_formatted": "R$ 359,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -5143,7 +5143,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=38859062459&a=2800712&m=17698",
-        "price": 399.99,
+        "price": 359.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
