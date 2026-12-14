@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "12/12/2026";
+var SHOES_UPDATED_AT = "13/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -3435,9 +3435,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "ate300",
-    "price": 299.99,
-    "price_formatted": "R$ 299,99",
+    "budget": "300a600",
+    "price": 325.99,
+    "price_formatted": "R$ 325,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3460,7 +3460,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 299.99,
+        "price": 325.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3596,8 +3596,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 749.99,
-    "price_formatted": "R$ 749,99",
+    "price": 819.99,
+    "price_formatted": "R$ 819,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -3620,7 +3620,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-zoom-fly-6-feminino-058279.html%3Fcor%3DA1",
-        "price": 749.99,
+        "price": 819.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
