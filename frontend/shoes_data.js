@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "13/12/2026";
+var SHOES_UPDATED_AT = "15/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -2114,8 +2114,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 269.99,
-    "price_formatted": "R$ 269,99",
+    "price": 289.99,
+    "price_formatted": "R$ 289,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -2138,7 +2138,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xRMDpP",
-        "price": 269.99,
+        "price": 329.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -3200,8 +3200,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 347.36,
-    "price_formatted": "R$ 347,36",
+    "price": 320.0,
+    "price_formatted": "R$ 320,00",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3224,7 +3224,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vag1pL",
-        "price": 427.49,
+        "price": 320.0,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3436,8 +3436,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 325.99,
-    "price_formatted": "R$ 325,99",
+    "price": 329.99,
+    "price_formatted": "R$ 329,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3460,7 +3460,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 325.99,
+        "price": 329.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3596,8 +3596,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 819.99,
-    "price_formatted": "R$ 819,99",
+    "price": 829.99,
+    "price_formatted": "R$ 829,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -3620,7 +3620,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-zoom-fly-6-feminino-058279.html%3Fcor%3DA1",
-        "price": 819.99,
+        "price": 829.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -5025,8 +5025,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 529.99,
-    "price_formatted": "R$ 529,99",
+    "price": 599.99,
+    "price_formatted": "R$ 599,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -5049,7 +5049,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=45459765521&a=2800712&m=17698",
-        "price": 529.99,
+        "price": 599.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
@@ -5118,8 +5118,8 @@ var SHOES = [
       "unissex"
     ],
     "budget": "300a600",
-    "price": 359.99,
-    "price_formatted": "R$ 359,99",
+    "price": 399.99,
+    "price_formatted": "R$ 399,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -5143,7 +5143,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/pclick.php?p=38859062459&a=2800712&m=17698",
-        "price": 359.99,
+        "price": 399.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
