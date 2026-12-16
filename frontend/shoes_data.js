@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "15/12/2026";
+var SHOES_UPDATED_AT = "16/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -2229,9 +2229,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "300a600",
-    "price": 539.99,
-    "price_formatted": "R$ 539,99",
+    "budget": "600a1000",
+    "price": 674.99,
+    "price_formatted": "R$ 674,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2255,7 +2255,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/3SuGrnC",
-        "price": 539.99,
+        "price": 749.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -3200,8 +3200,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 320.0,
-    "price_formatted": "R$ 320,00",
+    "price": 347.36,
+    "price_formatted": "R$ 347,36",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3224,7 +3224,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vag1pL",
-        "price": 320.0,
+        "price": 379.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
