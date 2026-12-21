@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "20/12/2026";
+var SHOES_UPDATED_AT = "21/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -3596,8 +3596,8 @@ var SHOES = [
       "feminino"
     ],
     "budget": "600a1000",
-    "price": 829.99,
-    "price_formatted": "R$ 829,99",
+    "price": 799.99,
+    "price_formatted": "R$ 799,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -3620,7 +3620,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-zoom-fly-6-feminino-058279.html%3Fcor%3DA1",
-        "price": 829.99,
+        "price": 799.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
