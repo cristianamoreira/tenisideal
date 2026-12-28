@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "27/12/2026";
+var SHOES_UPDATED_AT = "28/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -192,8 +192,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "600a1000",
-    "price": 699.99,
-    "price_formatted": "R$ 699,99",
+    "price": 799.0,
+    "price_formatted": "R$ 799,00",
     "levels": [
       "iniciante",
       "intermediario",
@@ -217,7 +217,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4uycDoE",
-        "price": 699.99,
+        "price": 799.99,
         "preco_pix": 0,
         "store": "ADIDAS",
         "label": "ADIDAS",
@@ -2317,7 +2317,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPFSoe",
-        "price": 699.99,
+        "price": 649.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -4103,8 +4103,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 149.99,
-    "price_formatted": "R$ 149,99",
+    "price": 169.99,
+    "price_formatted": "R$ 169,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -4127,7 +4127,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4eODXI6",
-        "price": 149.99,
+        "price": 169.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
