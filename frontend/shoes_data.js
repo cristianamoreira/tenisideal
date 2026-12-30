@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "29/12/2026";
+var SHOES_UPDATED_AT = "30/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
@@ -2114,8 +2114,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "ate300",
-    "price": 289.99,
-    "price_formatted": "R$ 289,99",
+    "price": 279.99,
+    "price_formatted": "R$ 279,99",
     "levels": [
       "intermediario",
       "avancado"
@@ -2138,7 +2138,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xRMDpP",
-        "price": 329.99,
+        "price": 279.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -2229,9 +2229,9 @@ var SHOES = [
     "sexo": [
       "feminino"
     ],
-    "budget": "600a1000",
-    "price": 674.99,
-    "price_formatted": "R$ 674,99",
+    "budget": "300a600",
+    "price": 549.99,
+    "price_formatted": "R$ 549,99",
     "levels": [
       "iniciante",
       "intermediario",
@@ -2255,7 +2255,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/3SuGrnC",
-        "price": 749.99,
+        "price": 549.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -2292,9 +2292,9 @@ var SHOES = [
     "sexo": [
       "masculino"
     ],
-    "budget": "600a1000",
-    "price": 629.99,
-    "price_formatted": "R$ 629,99",
+    "budget": "300a600",
+    "price": 599.99,
+    "price_formatted": "R$ 599,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -2317,7 +2317,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPFSoe",
-        "price": 649.99,
+        "price": 599.99,
         "preco_pix": 0,
         "store": "MIZUNO",
         "label": "MIZUNO",
@@ -3224,7 +3224,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4vag1pL",
-        "price": 379.99,
+        "price": 427.49,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -3436,8 +3436,8 @@ var SHOES = [
       "masculino"
     ],
     "budget": "300a600",
-    "price": 329.99,
-    "price_formatted": "R$ 329,99",
+    "price": 379.99,
+    "price_formatted": "R$ 379,99",
     "levels": [
       "iniciante",
       "intermediario"
@@ -3460,7 +3460,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://tidd.ly/4xPlnIw",
-        "price": 329.99,
+        "price": 379.99,
         "preco_pix": 0,
         "store": "NIKE",
         "label": "NIKE",
@@ -4367,7 +4367,7 @@ var SHOES = [
     "affiliate_links": {
       "oficial": {
         "url": "https://www.awin1.com/cread.php?awinmid=17698&awinaffid=2800712&platform=dl&ued=https%3A%2F%2Fwww.olympikus.com.br%2Ftenis-olympikus-corre-grafeno-3-43245330-3-692%2Fp",
-        "price": 549.99,
+        "price": 499.99,
         "preco_pix": 0,
         "store": "OLYMPIKUS",
         "label": "OLYMPIKUS",
