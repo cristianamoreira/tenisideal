@@ -1,5 +1,5 @@
 // Sincronizado de Google Sheets (Catálogo)
-var SHOES_UPDATED_AT = "30/12/2026";
+var SHOES_UPDATED_AT = "31/12/2026";
 var SHOES = [
   {
     "brand": "ADIDAS",
